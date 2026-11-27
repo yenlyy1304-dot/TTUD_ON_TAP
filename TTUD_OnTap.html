@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoa Văn SHZ – Ôn tập Tiếng Trung Ứng Dụng</title>
+<style>
+:root{--c:#c23320;--bg:#faf5ec;--sd:#f2e9da;--ln:#e4d9c6;--tx:#2b2622;--mu:#776c60;--ok:#4f7f64;--okb:#e3eee6;--no:#85567a;--nob:#f0e3ec}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;background:var(--bg);color:var(--tx);font:16px/1.55 "HanKai",Roboto,"Segoe UI","Helvetica Neue",Arial,"Noto Sans","KaiTi","Kaiti SC","STKaiti","楷体","DFKai-SB","BiauKai","AR PL UKai CN","Noto Serif CJK SC","Noto Serif SC","Songti SC",serif;-webkit-text-size-adjust:100%}
+aside{width:230px;flex:none;background:var(--sd);border-right:1px solid var(--ln);padding:22px 14px}
+.brand{font-weight:700;font-size:19px;color:var(--c)}
+.sub{font-size:13px;color:var(--mu);margin:2px 0 20px}
+.ls{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:8px;cursor:pointer;font:inherit;color:var(--tx);margin-bottom:4px}
+.ls small{display:block;font-size:13px;color:var(--mu)}
+.ls.on{background:#fff;box-shadow:inset 3px 0 0 var(--c);font-weight:600}
+main{flex:1;min-width:0;padding:14px 24px 40px}
+#tabs{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--ln);margin-bottom:20px}
+.tb{border:0;background:none;padding:11px 14px;font:inherit;cursor:pointer;white-space:nowrap;color:var(--mu);border-bottom:3px solid transparent}
+.tb.on{color:var(--tx);font-weight:600;border-color:var(--c)}
+.b{border:1.5px solid var(--c);background:var(--c);color:#fff;padding:9px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer}
+.b.o{background:#fff;color:var(--c)}
+.sp{border:1px solid var(--ln);background:#fff;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:15px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.bar.c{justify-content:center;gap:18px;margin-top:18px}
+.hero{max-width:640px;margin:20px auto 0;text-align:center}
+.bd{display:inline-block;border:1.5px solid var(--c);color:var(--c);border-radius:20px;padding:3px 16px;font-weight:700}
+.hero .py{color:var(--mu);margin-top:26px;font-size:18px}
+.hero h1{font-size:46px;margin:4px 0;letter-spacing:2px}
+.hero .vi{font-size:22px;font-weight:600}
+.hero h3{margin:34px 0 8px;text-align:left;border-left:4px solid var(--c);padding-left:10px}
+.hero ul{text-align:left;padding-left:22px;margin:0}
+.hero li{margin:7px 0}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--ln);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:680px}
+th{background:var(--sd);text-align:left;padding:10px;font-size:14px;position:sticky;top:0}
+td{padding:8px 10px;border-top:1px solid var(--ln);vertical-align:middle}
+td.h{font-size:22px;font-weight:400;font-family:"HanKai","KaiTi","Kaiti SC","STKaiti","楷体","DFKai-SB","BiauKai","AR PL UKai CN","Noto Serif CJK SC","Noto Serif SC","Songti SC",serif}
+.card{perspective:800px;cursor:pointer;height:112px}
+.in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s}
+.card.f .in{transform:rotateY(180deg)}
+.fr,.bk{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;border:1px solid var(--ln);border-top:4px solid var(--c);border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:6px;text-align:center}
+.bk{transform:rotateY(180deg)}
+.fr{font-size:34px;font-weight:600}
+.bk .p{font-size:20px;font-weight:600}
+.bk .m{font-size:14px}.bk .t{font-size:12px;color:var(--mu)}
+.big .card{height:320px;max-width:440px;margin:0 auto}
+.big .fr{font-size:110px}
+.big .bk .p{font-size:40px}.big .bk .m{font-size:24px}.big .bk .t{font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.qz{max-width:620px;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:22px}
+.pg{color:var(--mu);font-size:14px;margin-bottom:6px}
+.q{font-size:20px;margin-bottom:14px}
+.cn{font-size:30px;font-weight:600}
+.hint{font-size:15px;color:var(--mu);font-weight:400;margin-top:4px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.op{padding:14px 10px;border:1.5px solid var(--ln);background:var(--bg);border-radius:10px;font:inherit;font-size:17px;cursor:pointer}
+.op:hover:not(:disabled){border-color:var(--c)}
+.op.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.op.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.e{padding:10px 12px;border-radius:8px;margin-bottom:12px}
+.e.ok{background:var(--okb);color:var(--ok)}.e.no{background:var(--nob);color:var(--no)}
+.rs{font-size:54px;font-weight:700;color:var(--c)}
+.ph{max-width:520px;margin:50px auto;text-align:center;color:var(--mu);border:1.5px dashed var(--ln);border-radius:12px;padding:34px}
+.gw{max-width:760px;display:grid;gap:14px}.gc{background:#fff;border:1px solid var(--ln);border-left:4px solid var(--c);border-radius:10px;padding:14px 18px}.gc h3{margin:0 0 6px;font-size:20px}
+.st{display:inline-block;background:var(--sd);padding:3px 10px;border-radius:6px;font-weight:600;margin-bottom:6px}
+.ex{padding:6px 0;border-top:1px dashed var(--ln);cursor:pointer;font-size:19px}
+.nt{margin-top:8px;background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--mu)}
+.dl{max-width:620px;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:10px 16px;margin-bottom:16px}
+.ln{padding:5px 0;font-size:19px;cursor:pointer}.ln b{color:var(--mu);font-size:14px;margin-right:6px}
+.tk{border:1.5px solid var(--ln);background:var(--bg);border-radius:8px;padding:8px 14px;margin:4px;font:inherit;font-size:20px;cursor:pointer}
+#an{min-height:56px;border-bottom:2px solid var(--c);margin-bottom:10px}
+.in{width:100%;padding:12px;font:inherit;font-size:22px;border:1.5px solid var(--ln);border-radius:8px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.chip{width:42px;height:42px;border:1px solid var(--ln);background:#fff;border-radius:8px;font:inherit;font-size:20px;cursor:pointer}
+.chip.on{border:2px solid var(--c);font-weight:700}
+.hb{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:16px}.hb>div{text-align:center}.hb p{margin:6px 0;font-weight:600}
+.bx{width:200px;height:200px;background:linear-gradient(#e9cfc9,#e9cfc9) center/1px 100% no-repeat,linear-gradient(#e9cfc9,#e9cfc9) center/100% 1px no-repeat,#fff;border:1.5px solid var(--c);border-radius:6px;display:block;touch-action:none}
+.inf{max-width:620px;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:12px 16px;line-height:1.8}
+aside,main{position:relative;z-index:1}
+body{background:radial-gradient(circle at 88% 6%,rgba(214,69,44,.14),transparent 42%),linear-gradient(160deg,#fffaf2 0%,#faf0e1 55%,#f7e2d4 100%) fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23c23320' stroke-width='1.4'%3E%3Ccircle cx='32' cy='32' r='15'/%3E%3Crect x='27' y='27' width='10' height='10'/%3E%3C/g%3E%3C/svg%3E")}
+body::after{content:"学";position:fixed;right:-10px;bottom:-70px;font-size:380px;line-height:1;font-weight:700;color:rgba(194,51,32,.06);pointer-events:none}
+aside{background:linear-gradient(180deg,#a8261a 0%,#c23320 55%,#d65a3f 100%);border-right:0;box-shadow:4px 0 18px rgba(120,30,15,.2);color:#fff3e6}
+aside::after{content:"";display:block;height:28px;margin-top:22px;opacity:.45;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M2 26V2h24v20H8V8h12v8h-6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") repeat-x}
+.brand{color:#fff}.sub{color:#f6d9c8}.ls{color:#fff3e6}.ls small{color:#f3cdb9}.ls:hover{background:rgba(255,255,255,.12)}
+.ls.on{background:#fffaf2;color:var(--tx)}.ls.on small{color:var(--mu)}
+main::before{content:"";display:block;height:14px;margin:-14px -24px 12px;opacity:.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M1 13V1h26v8H7V5h14v4' fill='none' stroke='%23c23320' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x}
+#tabs{background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,0));border-radius:10px 10px 0 0}
+.b{background:linear-gradient(135deg,#d9482e,#a8261a);border-color:#a8261a;box-shadow:0 2px 6px rgba(168,38,26,.25)}
+.qz,.gc,.dl,.inf,.tw{background:linear-gradient(180deg,#fff,#fffaf3)}
+.hero{background:linear-gradient(160deg,#fff 0%,#fff6ea 60%,#fbe3d6 100%);border:1px solid var(--ln);border-radius:20px;padding:30px 34px;box-shadow:0 12px 34px rgba(168,38,26,.12);position:relative}
+.hero::before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(194,51,32,.3);border-radius:14px;pointer-events:none}
+.hero h1{color:#a8261a;margin:14px 0 4px}
+.rb ruby{ruby-position:over;margin:0 3px}.rb rt{font-size:15px;font-weight:500;color:var(--c);letter-spacing:0}
+.wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
+.wt{aspect-ratio:1;background:linear-gradient(145deg,#fff,#fbeee0);border:1.5px solid var(--ln);border-top:4px solid var(--c);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font:inherit;color:var(--tx);transition:.2s}
+.wt:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(194,51,32,.18)}
+.wh{font-size:38px;font-weight:600}.wh.s{font-size:28px}.wp{color:var(--mu);font-size:14px}
+.mo{position:fixed;inset:0;background:rgba(70,20,10,.5);z-index:20;display:flex;justify-content:center;overflow:auto;padding:20px}
+.mc{background:linear-gradient(180deg,#fffaf2,#fff);border-radius:16px;padding:20px;max-width:840px;width:100%;height:fit-content;border-top:6px solid var(--c)}
+.mh{display:flex;gap:16px;align-items:center;margin-bottom:10px}.mw{font-size:56px;font-weight:700}.mp{font-size:22px}
+.mc h4{margin:18px 0 4px}.rw{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.rs2{margin:8px 0;padding:8px 12px;border-radius:8px;background:var(--sd)}.rs2.ok{background:var(--okb);color:var(--ok)}.rs2.no{background:var(--nob);color:var(--no)}
+.dl.np .hint{display:none}
+@media(max-width:760px){aside::after{display:none}main::before{margin:-12px -12px 10px}}
+@media(max-width:760px){body{flex-direction:column}aside{width:auto;padding:12px;border-right:0;border-bottom:1px solid var(--ln)}#lessons{display:flex;gap:6px;overflow-x:auto}.ls{width:auto;white-space:nowrap}.sub{margin-bottom:8px}main{padding:12px}.opts{grid-template-columns:1fr}.hero h1{font-size:34px}}
+
+.sbh{display:flex;justify-content:space-between;align-items:center;width:100%;border:0;background:rgba(255,255,255,.14);color:#fff;font:inherit;font-weight:700;padding:10px 12px;border-radius:8px;cursor:pointer;margin:6px 0 4px;text-align:left}
+.sbh.cur{background:rgba(255,255,255,.28)}.sbh i{font-style:normal;margin-left:6px}.sbk .ls{margin-left:10px;width:calc(100% - 10px)}
+#tabs{gap:6px;padding:8px;background:#fff;border:1px solid var(--ln);border-radius:14px;box-shadow:0 4px 14px rgba(168,38,26,.14);position:sticky;top:0;z-index:5}
+.tb{padding:10px 16px;border-radius:10px;border-bottom:0;font-weight:600;color:var(--tx);background:var(--sd)}
+.tb:hover{background:#f6dccd}
+.tb.on{background:linear-gradient(135deg,#d9482e,#a8261a);color:#fff;box-shadow:0 3px 8px rgba(168,38,26,.3);border-color:transparent}
+@media(max-width:760px){.sbk{display:flex;gap:6px;align-items:center}.sbh{width:auto;white-space:nowrap;margin:0}.sbk .ls{margin-left:0;width:auto}}
+
+.hm{max-width:900px;margin:0 auto}
+.bn{position:relative;overflow:hidden;border-radius:22px;padding:44px 48px;color:#fff;background:linear-gradient(135deg,#c23320 0%,#a8261a 60%,#9c2315 100%);box-shadow:0 12px 34px rgba(168,38,26,.25)}
+.bn::after{content:"";position:absolute;top:-90px;right:-70px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.12)}
+.bn>*{position:relative;z-index:1}
+.bs{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:#fbe9e3}
+.bs i{width:12px;height:12px;border-radius:50%;background:#fff;display:inline-block}
+.bl{display:inline-block;margin:26px 0 14px;padding:5px 16px;border:1px solid rgba(255,255,255,.45);border-radius:10px;background:rgba(255,255,255,.18);font-weight:800;font-size:16px;letter-spacing:.5px}
+.bn .zh{font-family:"KaiTi","Kaiti SC","STKaiti","楷体","DFKai-SB","Noto Serif SC",serif;font-weight:700;font-size:64px;line-height:1.15;-webkit-text-stroke:1px #fff}
+.bn .py{font-size:24px;margin:6px 0 10px;color:#fbe9e3}
+.bn .vn{font-size:27px;font-weight:700}
+.gl{margin-top:20px;background:linear-gradient(180deg,#fff,#fffaf3);border:1px solid var(--ln);border-radius:16px;padding:20px 28px}
+.gl h3{margin:0 0 8px;border-left:4px solid var(--c);padding-left:10px}
+.gl ul{padding-left:22px;margin:0}.gl li{margin:7px 0}
+@media(max-width:760px){.bn{padding:28px 22px}.bn .zh{font-size:42px}.bn .py{font-size:18px}.bn .vn{font-size:21px}}
+
+.bn{position:relative;overflow:hidden;border-radius:22px;padding:40px 48px 44px;color:#fff;background:linear-gradient(135deg,#c23320 0%,#a8261a 65%,#9c2214 100%);box-shadow:0 12px 30px rgba(168,38,26,.25);margin-bottom:20px}
+.bn::after{content:"";position:absolute;right:-70px;top:-90px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.12)}
+.bn>*{position:relative;z-index:1}
+.bq{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.bq::before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.bl{display:inline-block;margin:22px 0 10px;padding:4px 16px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.18);border-radius:10px;font-weight:700}
+.bh1{margin:0;font-family:"HanKai","KaiTi","Kaiti SC","STKaiti","楷体","DFKai-SB","BiauKai","AR PL UKai CN","Noto Serif CJK SC","Noto Serif SC","Songti SC",serif;font-weight:700;font-size:62px;line-height:1.2;letter-spacing:2px;-webkit-text-stroke:1.3px #fff}
+.bp{font-size:22px;margin-top:4px;opacity:.95}
+.bv{font-size:27px;font-weight:700;margin-top:8px}
+.hero.gl{max-width:none;margin:0;text-align:left}.hero.gl h3{margin-top:0}
+@media(max-width:760px){.bn{padding:26px 22px 28px;border-radius:18px}.bh1{font-size:40px}.bp{font-size:18px}.bv{font-size:21px}}
+.logo{display:block;width:100%;height:auto;margin:2px 0 8px}
+@media(max-width:760px){.logo{max-width:170px;margin:0 0 6px}}
+.py,.bp,.mp,.wp,.dl .hint,.bk .p,.rb rt{font-family:"STXihei","华文细黑","STHeiti Light","STHeiti",Roboto,"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+@font-face{font-family:"HanKai";src:local("方正楷体"),local("方正楷体_GBK"),local("FZKai-Z03"),local("FZKTK--GBK1-0"),local("FZKTK--GBK1-0");unicode-range:U+2E80-9FFF,U+3000-303F,U+FF00-FFEF}
+</style></head><body>
+<aside><img class="logo" alt="Hoa Văn SHZ" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAABgCAYAAAA0AkXAAABwj0lEQVR42u1dZ5hkVdF+q3tmc4Yl55xzzjksSVFERFEEwYSCCQHJCgqSJIiigIASPpLknCQucUkLkheQJW1OM9Pd9f04b9E1Z2+HmenpvjPb53n66Znue2+fUKfqrXiAZmu2Zmu2FDVVzahqVlUz0efCz+f7rtmardmarRd5kuc9TR7Uv+VOVlWz/Mzez1TVgqq2a2gXqOrg5qw1W7M1W6qZWnMWmq3Zmi2twLo5C/1zHVW1he+bquosLbYT7Jrm4jdbszVbmhhZFsD6AAYCmC4iL/OzAoAMgE34/j8ReUdVRUS0OXMNWSeISL45G83Wn4GViKiqrghgYQBt5D8CYIaIvNHkQf1mjdcAMIgf50VkgqqOAfAkgJW59oeKyFWpVJzoJknVqzk36X01t37/swCo6iBVnURNf5qqruauOdpZAX7rgVyzNR5M15jXtfCVae71ZmsgbWdIj5ur6hTt3Oap6oZNPtT3eZeq7sUQDd/2VdX9VfVdVR2vqtvx2pZGAL+MY4rN+KFma7Zmm09Y8f1KMrB2Vf1YVW9S1QdVtUNV2/jdNk3B1TAlZ6Sqnqiq16rq86p6tl+/Zmu2fsqX1lbV98l/5vL9eVUd0DTq9Ol1XUpVP3Qxzh2qmlPVqaq6AY06rUnyRnqpYwK6OUQk14XBDEjhPOdFpCMFiz0QzZCbuLX1lussZobV/E4SA+1K/9z99q5dfUa1/eruc2s4xvnuV9WMiBRodf4Pgss0qV0K4FDyl0Kt+9rVta+F4PS/0R3aq/a+HtK1kCYHAXgOgHkHPgSwpohML+XOTqDt+ejbuVIXB7AFgOUBbAzgnyJyiwvl6fU17e19VKtn1qJPte5Df9ov7tqsiORVdR0AdwBY0n19gYgcYdf05nxX6nO9eF531rU3ZWg3aVAAZAHcCWBHfnUqgKkAzub/TwHYDgzdide3ZoDMgWaNhZqqjkKIIVkdwFIAliABLgpgKBnyIAD1M41XAZw5uf8QkWNVtaVaZaCWc0qBMhzAw5wvXcCBtI1/OoCdReRDA159VAu2fVMyntRpvYWuMrZy8Xm1it2r9jnVXOdofi0AvwawNYDRAHIA3gRwNYDzCLSlO/NRC6VkAbbatIpIB0Nofk0+KQDWFZGJ8V6kYSRTjnfSJVqgQpRX1fUJ0K3dJSK7l9rnvRmDav2nXMtXuqY7e7Sne6W3fqcZ2zs/nYpITlVXB/BPKvgdNPztC+CZSkp9b69ng+RXlnRfqDR/tdwjPey3KeM/BfAHALMBPCMiu/D7mwBsD2AIgNMBnNQrAJrMQ/yDVXVhABsB2AHAlgBWpRDsiy6+v4rI4Q0G0CMJHhZusrEv2mxavd7rqwA6AWwM4j4Zw4+mAZgqInNK3dPI/taazpN+R1WHkInlEZIKC03Sb7jAHAjgCgD7UbFpAbCOiLzkvAgSCxxVHQ1gIQCDAcwB8LmITIuEmsmkhxESRgXA+3z+zHIW7loKZXPvRvszS1o0Q08OwQvW3qSMBW4fZEjHZmhTEZmzoCsdDHVoIdbLcH5y8R6p1lrfmwCaynorP1oUQCv3NxCs0ApgMoABItKWJP9aekhAXwBnZivuCOBrfB+dcFveLA3uldZmG6MjJf1p49w1LdBh/G38u9bKymAAfwWwDGkApIPjReSRJAsbAcOyAC5D0c0tAOYB+KaIfJ5wn21gAbAbgP0BbMbfHchn5AB8oKrjAdwA4N+0gFRkPq5fvwawF+cr62i7FcC5AG5M0qxLgJOFVPUfCF4jJT0OAHCHiJxWyUKoqscA2MPtqSyAdwAcAiDnhY+q/hXAWgRaX/ArWjF+IiLPJf2eG/duAI7jHJp1MIsQbvAdzkdS+MhSAK7i+uU5vrtF5NQI2Nv6jUOwxLa7+e0qPWcBHCcij6rqcQB25Rwpf/8GETkvgYZsXrMA/kxDRQ5F1+TJIvKA6+ulCJ5A48MDAZwiInfHNOXmYz0A5/MeE4iLIngTOyhDPua88tYv1jGvqssDOJAyYR0AI9i/AoDpqvoKQrjO1SLyqvv9aU4+jQYwUlX/BGAlVc27Z2QB/NFCPEqMwejO1iiPkE3/dtKc+v2gqqtwf24KYBUAiwEYxt+eC2CKqr4D4FUA9yC4fOdWGQ6wA4CTHY2Cz20F8JiIHJ0EyNz9Pwbw9Yj2Cpy300TkziRe4ehmKIDLOaa8410Z8q7vlTJQuLk9CCGcqsNhisdF5JhoP9v123HM+W7KMZufU0TkPlU9gopcO5/XAuAeEfldhX5fBGBNzr1yL5wuIneUmDO771AA3+X8eKwwQFWvFpGLK9y/OIC/OxqyOVcAPxOR58vImL8AWMPtu88BHGgGFoaXnOf4SoZA8FDKoERDharuC+DIaA2fEZGfV1JYVXUJ8r8laeAbQRA6gM9pAzBHVT8D8AaA+wHc6ZVh9z4awDWYP5T3MFY7KTUvmwH4vZvHLIBJvG9uwrht/wwgX9iXyvoy7rfn0Wj5BIDrADzA3+oZ8LeC4u7/5VX1dy643lqBwdh5/h1nOKa95fh+oXM/NMLaY0k7H7p5XZCbjX+Kqi7jrUU1muvhCbSsqrq/s0LNZ6lS1bVK9HfJuI8u83cDVX2gC2N/2mUCZ6oYy0BX0SKp3Vbt/Llk4PEJz3mbiRbzJdJU0Ze/25y4uVyxwjycmrQW0dweUub+n8T3u99eLeH6GxLW0GqEfr9GdP1VPu/6hO8uKUF7Nrctqvpawn3fjPr6RsI1303ib24ed6ii7zafGTePA1X1VFZSKbWHfWtT1X+r6ndU9Ye8r0D58aGqjlXVd0r8/puqOiyu2OH6cnXCPesmrKm/dzNVvZGVFrrSdi1Fm12knVk0SiFpT3HNJ5a5/8hScsut7VYVxnKo/VaZZ5yacN8DCfNp1x9Qo/3ybT7vL2X2a7aUZ0FVJyTc9/0Se8FXf3qyTJ9eKFU1xv3uCsRFSe2eJH7s7n0pun4GvdN23XYl6GiJEnRka/KzhPseT7on4d7Nu7F2b6rqdxzPMD62WInrNyoxL9aHfRLueZ+hryjBE3ZiAmi17V4qKJ3oKtNFkJERESV6X4ka0QQAxyLENheojanTBjN9wNrcbM3mLYKzSMcdfOWr8EQUaM3Iu/eZsZWceyhPQP4wQpyV3dsRXW+f5/j3RgDuUdXvmjZcoi+2rzfmvsxH/bLnbaGqY53LvVzLUou/ive2u2ctjRBOowk8xf7fECH3IRe9Lk+4dlfOQ0fUb/t/N5vHMv21a9sTxn+Mqi5q1tKEdbR72/g+p4JnqJ3XtEevfMIrvmae+xt8jl1nvz+3Crqd5e4rRbOertuqpOt47u3v/yIkU+0rIn9yseUFVV0EwN0AfgNgZHQ/nCzwdDAAwN704lzI+8wy+xCAz6Jx+b6sCOAIWqeSZNrcaD3Nm5dkUcuq6ukAHgHwZVom7Xfa3Xzk3Z6dx/epACY6PlKpDYn65Z87FCH+v5OcNhkMYD1axGP6smcNiubaN/tsD85DW7Q/jHb35G8VKtB/PqL52WWuT6L7ruyXudF+8WvbXsV+tTY7YZ+VCsUxC+YKANZ2cxXz+9UArE46ypSRLzOi+4y+dlbVL5Xh7bOjNY7lS/y8PH+rEi22d3ENY/4Qy5VCwpiNLxW4Xy9T1ZO4Z7PuutkJc1PJ4tsR7cc8eV2S56agqkcBuIt7yMveOALBy96dADysquMovzNdAtDux4eq6kkAngVwGIDhDjRnOBlNsNxsfbkZHftXNTSdTXgl7aF9EJLhhjnXeJauSQHwEQFDBvPHk7UA+LuqfoUbOVtGQO7qXIRZ3mvvStf49i4RpJKCAAD3opg4k3GK8k4lBLb9v7P7DRvXOwCe4e97xmv9ziT0O0MhtnoF67kkrIVZlhYDcEwZwBXfV45PDuJcmNvSv5LoIb7G7h9YhvYyNaLZ7tC1RP3IEihuKiJ7iMhNLqMdtPrcAmBbpxAKaTtLgf6ho+WWKLTI00ErQmLWMc4Ik7SmCuAX9PYUEmgiU2FfCgBhDsL/0SXd6uSa9WWA66/9divXsBXAKyIyiWC8mlj9kdG8ZiMwsXMZ5XgPdA5NitdoeBKQ51iNb+zM61ujfWb/b6Wqi1RQsKWL9Dowovuu7pfB7v7e3i/xnO+EYoxsS8SXbGy7lFFcyskJW/ffMYwwSbnPVBinVJJBNVrD+N6W6D4LAfqILwtFa+V3Zmg9UVX3iHLLsj3kUYn9d4arHyNU2LAQPXH7uEDeNDWSNxkC6VEAblTVzbgnMhXDEnxMGGNNLqA1CZHwb7Zma7byDNtiQv/uNnDGgYy/8vUBN+/qAH5JpmyausXN/VVVnwbwfhwbxjhpi632zPxphDjZEU6wjhOR61S1rJXCVb2YqKrPAdg8Es47q+oZCdaHfEJfDLjexhi1L7K4VXUsgG0cM80DeBzAVrw3R0G1M4BXHEOu1rtg1x+uqpeIyCvdDAGysU/ges5zCkWB1vYvuWuF1rLraGXxpQpbEeIDq7VcNrrlEOIav6iwYaBRVc9BiBfucEIpQ8vsqVzLOQiJsl8DcDSKMfX+xMknAJyIEAs8h/GKmrAGto/GADhJRL7XjTJp4mJMv0xrmVcQswDepvL4HIBP2M9hAJbjPt2FVms4ZbcS7YwsAbYMNOzkKj8Ivb+2t/eMwF3B9RfsW7mxrkYLnD2jHSF+e2sn2xcCsLWq3ljFmKrdLxPJ43JOKSogxM9+NeKHOQDXIlRc+qLKCcHzq3XcL8Zfxrn/s+SnywEY6/qxp6qe28V+qZvfNQAcLiLnki/2pZM+bd0+JX/+iP+P4l7/NRUgH/d9rKreTRDdW4bXLPfNpgh5PwVH90LaPxvAlez7IGLc4xC8vpZXkKfsuYIH6MxqqQI8W2mhH/DHB5Cwq9Vumq3Zmi1sJFXVUyiYrHqBCb4jROSC6JYPAdzHGNhD3bU5AobfiMhhcYwXwfTqANaNnncBgKOc4ASAHVV1eLkKB5FgzwG4zQFoHy6yuIj8z7nDLcljFYQEMjjLcgHATQnP3p4M18baxn6vzc+t7UV+1BUBI04ADgJwGoB9urmWeb4/TlAY8851EgD0dAA/EJG5VQjrVJMyhVI74wMtKWdrhASrmLafoqI2xT3jUwCnMtbyZmfZszVaGsB4gudMCUAiThAWABykqheLyLMEH9WAmCzL8h0I4CAUvSu2ZjMpSP8hIjPKyMrFUAwBqLSG1q9R0f/vch8szc9W5l59hhZys2yvzb1t++9lgvGl3bOGlwCYNle7oZgk3wrgfwAuRqi/7eduLxG5oYJ+Xc1+KfD9eQCHJ8zfcgjJXB5AtwH4qYh83qj94hTDsVTiPd1dQ6v07u6zjQEsTU9EtVWL4jrrx6rqNQA+7qOHE7UDeE1E2vj/x9zrHyDU8Peev00QQjpe70UAbYnWf3RGGXvPAfi6iNwc3fO+qt6FkGS/u1OactyX3xeRMyslIhnxnAngIjIWc701wzSabYHCv87V648TF+/CLiNAcrT67Oc2o1mgrxSRC1S1lTGY4hKFBMCPAbyAzpUHFMABqrpU5GK1pIydKRg7eH0bQpWACZHwWYpg2FuzKgn+OxwTsueMcAImEwmG7VCM97TP3wQw3t1vz94NxQokQChhdgff/TM3VtVlLYu7ivWbTaDhQcTeqrpLFIfXVc7sT1htYfJcC5KrEGUALMzrWqP7WnqL9nrR2hT//TN0zncRhJCNb4nIFI45406mHSAi9yPESmcii/JSAH5U4bffoDXY9sUAhGz8rlgm8yyVeDKKVnCzjs0EsLeInC8iM9wpuv7VQgVisikIXShjNjLq61uORjs4Jzs62sm4PWJ7GwjxnHHc7/ASANP24K7Rb7/NfTY12mfbU8HO1+IAlOiY9hae4teCYunOGFgu5K+rcr8gab9Ee6Zq6yXft2EfzRoJhDj/p9085jnvO0ZzWGkPvUD+bHxpLEJVnlpV3Ko3/xAAQ9w+zxLA/guhOkbGjb8FIZa/3Hz1VPbmaZjZKpK9WQB/EJGbSV+eN7WKyDwA33aW9ILjU4ep6tBMFeD5YgC/QDEerGl1brYFseXMhcp3e+XJ6KqpEf41BBdQwTHndoS4N0EIY8i7Z+doIWtDKPbugYm5kMdFjN76My767bdEZDKAxxKsN+OqnAO7/iUAL7rPDADvWkJAjEt4xi2srZk1Jkcgs2MEwl4SkVnOyusF1XZVAn8QcPwNoba2uL79nuEBhQQwX5VljTSR43rZe74MHX1xnbuv3G/mS9Bege8daFzohy/juGOkoAiAy1mCqkVEOlyfCwA6aGH7C8GjD8dRAPuUsCTbNc/TQgQHvHeyRCwHdPIVLKN70grmQ3wyBDEP2VHNXKdC9MojxF1nS1VgKGWNpdLp2xzM783Y1Y3BxrE331vIPx5NUFqHJyl7VDiTlObnWJP72Wiel6GVsNp9VmnsWof9oiX2i+fX1e4Xu24Px3uA4EF5DSHUCJHitWe1ypsD4o+5+wsAvqeqaxP8ZbuoFMatI+IXneYHvRMmUnDzXOA48pw3PxYrIViN7M2X6H81svcbbm4NRH8M4FzyoJznTfRKtYrIpwgeUF/iEQBWArB1qQ2RdfFsh6OYDd20OjdbWlq962GPVNVRqrqwqo52r4V40uboKiwi27p+mxB9QkRed5pykoVMaD3+2Al4Y05bGMNyAnJJhJrSvhmjf4rWDu9F2pVHxZetxsFnt7Cft7t1MN6wtaoOsuRG5/rc3Al3EzT/jiyzQLEOtmdUD7NPDyZYKfbuAq0MoPX9pgggrA/g227uC1Uy5Hq2wSVobwzfx6Jxp7jaemyOYkI5nKXm/7h+mkRPNNTMc+viY3lXBbBkGUvcIATPqP9eUUzEyjtrbrm2Z4JwfRvA3yhcO8yqnADIPDDr6glro6I5nOMsmkb/G6jq4vY7qroCOscuT0KIyx4UPXuY27Oxd2pHdE5gBoBH+d19bh4Lbn76UhtYYr94ft1ajbXcKfbbRzT4NHnGs7Tai6PbrVR14S5Y7TsQKs+IA2oDEULMPNjMd3N/LhTxC3stzLkY1ht8wR+XzX00HKGSCdD5LJBPKjxrNNdzoRL9H1mONzE5eCt0Dh8EQn3/qSh9eqSt3w0oenL9vtg+sb4j3c1HIBTXtnjnJnhutjSBZ7O+9LqFje9/BI/zLAPQypWMGoXgqrJNbMzwaWfByJUArRm6wF9C8Th3Y9arm1WLrk0lsx8RCch7+P4KXxu4vq+McBTz+CoSV4x53I7ges/GzyFItzFuBmARd58gJBI9GQEmoJhomHPr+wjn4BFaj0e5/pmg+qxCvKEBrIEAzkQ4SMUDruNV9Xo+v7csMt1pxp/3R4i1LFdxZFFHR42Io17HzafR50cAJnL9ChUE7VORYC1QMC5PkJi0txbi6Yf3IiTxWRWPNQB8V0QudPRUSrhmERKFxIF+ALifCa6dTqClojmswhzPKHPst7gyZ7HgzyGEcFgSY57XbATgVl6zBULSZRvp+TEq1rFneHjCnijwt3d3e68V4UCOp/ndfW7/2Rh25rjbU37Sns3B7gjeiXKl5BYrx3cd788jWOCXixR7U+g/QzgIaG9HE4sgJGPehOqSLxdBqFzzFgGmKXJ7qurOInJvlYpgktwZQ6WoVJJewdFhrZIW1SmdXwBOVf0lDU1eLk1HKIkJlLawX016L9X/oW7MmjAHS3L9PH8BgPEVQkBMaX0XIVxsjej5q5cq9bEZQlZioQmemy1lzVzDl4jIR3U82nphbsJlEl7LAli8kgXbMW2/ud/tAoiflPDdoi4eUKPwDQu5mgHgCbOoODCtbo/v1gXmCFq9XnVMy9ZgxwRhBnQuT3YrlfQWV1fe98GY2usAJnKNP0LRim7PWwTAlgmW6VJtrIhMRHCZ+qz+pQH8yAGDXAWGXu82vAztLcP+D2igMotIQFn7NOkEtCQhhZAwG8cgw+0rSdg7AykAT3dKktHj0aq6UGS5S+rDGLcv/W+87C3nrlzkVwnOnuV70msVk6flrKQJlr+8iHyIUN7R93srd81O0T138ZjkuMb2MA+qXTLcSBRDn+zaZ5n8m0EIz5oYAZLVAKxVw5jc3m5DK+yXZVE5bMDPz+6OL5gF8z4zcKBotTfFTxFCPqp9/ggqaWdFNAyEUm+2jt0xGGUJIJctMRfLoYL3tButlXJpMK3EG7LCzTHoHIMsCKdGTq7Abxer0P+xFfqzNDp7HGxfvlMunMedktiGYg6O3wOLzHcKE11fl6BYX1PqwIBr+Wq2/tssHuwFAL8p5RrupZbD/EX9/aujApMcis5udvt8Vhf6MDPhMyu3ZXHEoxBCRXx7ESHLfgCZ8UMRyAWAcVZOrizHL4ZxtAO404FZa9tyXdoYW+wz1w0c3VxkO1+AjHUpqP16Pso1H8S+3RcBaEWoxlEtyGtl305F5zJaCuAnqjoCIdmwkEK6b6/wajTvG5Ew33OqUG7s2tkl9tDACgBEROQh0mKsFB2aQJ/x/huFZHf+9BKgfwSfvTyFetJrYJXzNSDqi1VneSy6dltuliFuPw0kP3hQVVvR+WhpU7qSQMPWCN4KPyf3c38NiqyrPqRlj+g5aTey9Gi/WMw7+dOukWL/BoA3LYGU82XzZJ7BHVV1aJVhHDan/0CIq7bfydNAsGcPZJ0dSFVuLmrlcbNxjiXvfpEK5TMIZ4b4cn3mYfxtAi+IW6X+5yr0Z1iJ58/ogvFqbsIzBvnNYJa8nwJYC52z7GsNmP2pNVLjV7NVvw6FXnr1pqWrDcD3GDdZT3diC+Yv6u9flWLqCiXG05XY1UEJn7UhxGr5OOIlot+7njGabXy/GyHG0wPIdQGsUuEUrbjvtzogbvdsCmBRrsuqYIiJ+61XUAxb8eEbO6F4eIUBoesYVzqHlvMbON6se94Oqjqs2nhDWrwf57M84BoL4HsApqBrrtJ6tGwF2huQAt6XL7Fnqm0DSsibeRUEttHPyc6qZTT6U4LLKZVAeMLnwyrs40IZPqpVgIzhmN9rYKe/PRJduzoV45VocbO5fkxELHyjLWE+hyT8/m6u/5bEfDP5gu2z69A5XAEIp3/2lbrEmRrsF/t+beIh3+4SkVlMYsuLyMsoesfMkLccqk++tFM85wD4HeYPRTia/HRmBaBZ6tmtFeai1jhPEDxHKyFU0/GnyvpycIeIyIuVKqpU0f9K9xfKPLda3DEgwRgwr8W0LYQEosUQKm70huXZGEtS/egO1C72pjcIoj+2vqZw2MY7QUSesdqzdVI0BKHE00R0rqJh85gjAPtmmQ04i2BgUPT5IlWU4rFrF436BAQ3uT+RMC72D1pDlkWxvm3OfWdux0EIpe8mVkEXNv6nEeL2VnT7eyStZNcTFLc4YJFB5/CNnKrmo34bKMoBOERVv4RiXG8LecVAB36XRyh6/3AVgirj+N1vEWpAD3BC70cI8XZTUdktiDrS3osIh3gk0Z4Bnf3R+UCHagVJVXMW9Sef8DtTEsDHCJaqa6/wfDtIw1fcsGd8UgY0COjFYPz+9ZwHE9SLIxyM8mGZ359ZQmFassS+zHMfm4FpYDetskkA2gDSeFq8LBFyBEJ+weoOLGcB3OlO8exIAAfDEGJ0LRkuPilPeN8vVHWuW4th6FwuEwg5EyuKyH9TXJvY6PN1hFr1AxNo3vj1AQihAVqBLnd1gM945jqqerZbv3kohkGIs7COQ9GaXw1fyiLUlj6K8210vLmqboRwwFZX2xzytJnRetrvtiHE2G+L3vNiSQRWxyOcBPtAlUrZNQj5FC0l+r8Kkj2Rdu3UiF8anSxalpiKYU9ZhLMbYgD9aYuzPudV9Xu8sJbWZ42E+UyEhJHHSejvISQxzO3hAmbIDP6C4G7qLQt6f2nvIrgwMjXaOOIUmFV7wbqVRUjWOKOaUINeYMp/ouW21GZbEsCBZcDnVDLAlaL5Xp1W33JJR3mGQ6wcMfcMiifYFZhtvLO7xvqyVxWWFnDf/KkSPbC/WR5yca8D0Pa7mxNAbxOB+fnCN8igVkDxdNOMs15+s0K/LdlpLwLoSm5Oe/YAEXlZVa9EsDrnHRjfByHcZRU0PizCBPG9IvKLCsx+UwLoAkofp96WAEaHVOjD0ITPZmP+mNs33bNtni328o1yuQoEgatHez1DmVAONNh1OReaEytFPwZwVQllAAhltT5BCOXw87K5T350yvo1VGZs/91NfleoEkh7C3RrCQD9OoIrf303HxsiHNJh1rAOhPhRRUjui5WUFhSt6MYvN0RIUvPlaIdyD5Trr53AtitCwlcG6QyXND7zRBX7ZRMC6EKZvQcU45+9MrU9X5UUzl1V9RgXClKOjg2HdajqyQhVijw/OwLV5cvEcmsGwiFdc8vMxSEE0IUarsN0Zxm2GOKnEEKtbrOjsKv0HP5GRN4q0/9tKANK0eQkKhJDor2/VoIMTGpjHKbxce5vtDgBPRQhO72W1md7VpaC/s8AbhCRSb2GdlRnodmqWZMjETJ/a+WWa+Hm/xaAK7ogULrCCA43ZtSATPCRdAfHWdUGZhcqZz0WkVmq+rIDm8Y0t2ds49wSyVYZCvG1uIk1EmBPO1C7DkG2BzFWls0DK6tikkVnN/hmPJjlgy4kZ94M4PtRn9altWvtSBBPQEg+tH5lXHm/YZHSa2FeMT/KOsb8RfgHa3Z2lHAHaiSo1AGur9JqbvPzddSnuktX2pAStCduLVurAG0fJ3y3bKn4Sn6+bLQPAeAjd6S0Tyr1ilue4Gxr8v5SMsUqQ4yLBJTJjPfKWM8tBtri8l/hqZ1HoBjOsRkBqVWtiPdlTlWf5r4pOCvXFqq6noi84CtxsCb5LDdH7WUs5OXaiIRxzeRvFFT1AQJoa19D0SsiCHGlr7t9Gvej1QFom/tdnDXV9kmpGswtCQao3QGcX0JJS1MbWGK/wPGpcvvFjqdfziktlfip8SUPtNdEqE7zHDqXTysFoPNcz1tYDWUnFON793DGh67IVTu86aMEA4MpVrUqY2c84mOEajE23qkiMjPiLV3xII9R1UnoXP7V939UGSAPAJMRPKsbRuu2o6oeX25daNjaCsXTcX25wsf96UbboFijr1bAx9oZADYWkXN4xKU/jShTo5ed2ta0Ole5PgRrhTK1Tat6kel3qOriCDFctQS3BsSPEZGJVl+4EdZAHliRK3EQQDW1g++MNqCduHYA57ElAcCYsvADFEtLGUDuoAXM2m6Yv4yZxQMOIoAYyL99HWhjTCOcZaXaMI4naV3wPGNVhPi/ZaN7OlXfcDS4VwmhMjDq98Bojuw316awqsS7/FHeGRF5H8B5bj0EwZ25YQ35YE32QBW0V03c7cSEudu6hDJqdLdltOZK6ygiUPAEOp/YZb/5I7O+xVY40kFBVTdE0YXsr7mPx4VnyoADiZSi3yOELVjfWhHCOMrNz20R8LFTDc9yyWQt0UllGXrCukoj8UEnvl/e+POQA7Jm9VzdAcI7uT4GBOclAJmhHpihGCaViYDywIRXNoFWtmJN6gLSnUyoSfvF7ZlKBw+ZYr8D59DH1pfip60RP7WKHbtVwUsyCfRxnHuG0kCzZ5W8OW6lDqOxuai1PFWE0MJJfM000Gwn7XYx/LKc7K0Y/svf8vXNbU43BbA9eVBrguyFk73xXp0M4EHPgPZB7Wqg+vp/B4nI0SIy3UBudBpRoRYvdD75ptmqs9aLMYuevByzvRAhQ71WDNYskreJyEV1Dt3ojbm+GZ1PYjKLwCmqugKVkKw7+lT42W4IR4qahcwAyt1UKoQCcrcEgHs+BedefLfXnnDhH+ha+SUfxjEdwAPoXAVnFEI8cUtkKTALSsHFly2MzpU6bG5+4fo5jv0ahxC7ONtdZ0Jmjy4KFzs05lwUj5ctILj5RvfTLf94gvV6Y1XdgV5IA4nmTVoJxRPYMg6wPlokgy/oYBpC8pk/8raAEMt5gh004umbwHQAabQVneOfOwBc1gXrrilF/0Oo9e2tbQsR5JSyst+KkFSbcTynQAB1uaoOcbLqi4pP7nS17jRvgU6qyPMEQlx5JvKg2P93RHMzL8F4NcwBiFXR2SMEhBCZ70b7y95/EM1XgaB/J5Mb/Vg0FhJOczV++q+IL/m/k5Kj93CW/mr4qh1CNR7APyMlddE+NIetTtE0MJp3J0HWu13pZIWXv+ep6qhI9lpVq5yqHoYQFhmX37tGRD7PUDttRXB11WpjGMM9TkSuVNVW0+RTXIR9gWveCtgD67MJwu/R0pOrkRfAmNCntGKJs1j2xZYVkU8I2ExQmzBcAsDtqrqNYzIGOL4O4Fpn4fCnUp3q1nElBJevP2QlB+BCEblTRG7ju71up+XN5ygIQkjJ6C6cogUCY887hiKERniAMAHAi87tb9dugWLsrrWPAJxj/eT7HXy/Bp0PYfGnKUoXBJUScE3nPPoEk/7Go2xu/8O5zbhxtgC4RFU3cSAxp6qrUICPQOfEm09RLF+Yj6y/5yDEPvoY/TxCLdtTVXWkp29VXRHhsInN3fUm5C5nnHq2C3u+QOH3Z3Q+Grzc/a0iMhvhUCAf32j3HgTgSVX9jqoub7RDxWEYQqJfd9rIBIVvtrPMfx7Ruaf3VxASS/13c0oBaLYdqUR4wP+6iFwW7S97vxgh9AWORyiA3RcAQ1UHa4hvk7BGf4/40hd/IyTreXAGABuq6ipd9JrafjoZIawn0wf5knLMDZfZ5CGvALg84jEWGnmbHZtucpcKwBE0CmpkGJgO4GxVFXPTLY7OQdK1AD4TAPyRlrQmcO6fFuyME7ZnoHNsby2UMAFwJGPmMw0K3ajhdGkG4YCiJ1CsKGEbeTWEmq6PqOoFqvoXVX2WTHmEY56moPyWlQcsE3wnCsiCm7s3ALxNrbrFadhWD/oeFHMUbO/aKVqoQplWB8w+dozeP/OLknd0t8WAaE93nX3+GOer1VssVXUg+32vu9/6uAlClYCuWAQNcP0DoV5pFumP7+wu7WV5bO2fUQwfsvVaAcAjqnqPql6iqncgxNhugs61W4WKzRQPbM2lLyLvAfhlBFyNDn4DYIKqXqWq56rqrQixoeMi8NyKkKh2LNemarnhjgafiXBqqFQh08zidzWAi1EspegVgLVpDX9OVV9R1SdU9TmEUwNXdNbhavka0Dlu02i4LXrWgyUUoXtcvH9Sze0kAL1HwnPup4VwYMI+yyB4lhAp2DtQEWpHP20udMkr9hnyuJc4R60J/PR+x9ONVw9E0Wpf7e/bfnoHwTsj/ZQv1ZMBCkJYzLuUvR5Eb4lwKuE9qnqeql6KcNbEn1AMdVTHE45i+F/GFnp5FF1cPV0k27xXUJhJEzz3W4IUMvG/oJjFXotNbiDxXyLyrzqWrEME5rpqkSx3n1n75yGEIbxOYZ2LFM+tEcIfDkNwf1t4hQGYVgB/FZGTohJAu7vftDjpBwla4WqW5hGOWc0juPQ/SrAyjauW0XNtPkeI2fS/7a2WOXSuvmGJy0MQYjs14h0POO9IPqHfd6HzcbBWJWDnCutRCnB1kLlWdV8D6KgWv1VwCtx40lGHoz2bv0NJS8PdWnbw+ocAnJMUSuVcz5cA+IMTPDlHv8siVKr5KRWnEY5+LbFtEoB9ReSziCaqnU8b59XofKR8uX1p9/yQvKzFAXpTNnLkcWsgeGvX53h8LfEcqg8xGxn1RVE8rKHgAHTB9cF4620JczMHnUMnlfMLVV0GId7T9qPtm4cI1vLRPsvx89sjgF9ACCPYukZ0nub9Mg6da3wrgGdE5FPypQ7Pl3jNawins/o1VAB7RBiomv6aFfoshKpAXiktd6/20nz01r316H+BfP4TBC/5Jw5Em/ywClY/AXAwivkGBQe2WwCcJCKXGSaxjbFcwobsbjPt+bk6nxTXbPVtGTKPXyIcDVvL0I0sBelPXZ3Tuhoh0L0DesreZ4eU0FK3E4Ir3IS1Cey26AW3eecC+LWIHO7jylR1UWrRZvk1a9FDSRY4F7c6A53Lv9l9O6vqoGrDOHjNvxPGbtbLF2m58W4wEISsFI0xh+JBEoUSQmUiOh8jnmRlQzVr6IDfnVwPb4Xuaa30WtFRTWiPgn82gH0diPb1gNsd3XWgGHPbSqVlPyqAhSSjCOcyIyK/RqhlO9vRt0TPj3+jBSHRZ3tW00jyOFWcT6cU5Z1SVNXc8O/vU4n4wPU962jT9z/nnp9x12uVFmiJ5r8tovuXUUzQtX39ITrH2noALeicpGxhIlsjxPV7AD0FxcM/8iUs3U+i6FnyfR9XYU2kj+4XO415KPmzVzYEwWPnFQpPPxla5e9zfTB+ugXLnAKdE5bL8SWzQk9B58NVKt3bK7KrF++tl+y1snkvIOQ2PBXt745ob7c7udyCELr2XRE52crveUIYWyMA7bXp6c2kvn5rfbb6jZsAOBG1C93wVssf0ArVCA+GRv2pmfbsNvIHIjKOFrnHEZKAkjLizXV4CYBNReQPCVUJtqeA9O7G6QihFUkC0oPqOxPGsAKtbPMJiySFh+vzEJmMt07a+43MmraQsbg+dd5d+xItOYgBlIu5b3fCzAPyrVR16SSlocr2GwKRbI34liZYGbtDezW5zylwH5JmTkBwafrTyozuLJThRYQyheNE5LMSpRaT6PtchNjmy1CsijEgou1WguyHESrR7Cwib/e00o4D8vejeOJkpUx9dbzt7wjen5+yb5/zsnh/WgjFFIQQoAsB7IcQgoIKYxgV/T/PWaBtndoQ4jZfRAhrmoAQgzsrITZ8TsJvWKLi3m6vWJ8eE5HPk9bTKdhTOH5EFvBdCDKTaL0nOKI71sda7hcb36bkgQW37m2On5Zb19vROdwiz7XesRt8yTwjl6IYYpbvBZ5TyzWsJc/UWvbfeUxfQYhv/zFCqEaevMjvbTut8j0Er90mtDx3UuxN4zoBxaNQszWYAAGwg4g8WC/3uzuU4ToysZ6Oxe6/SER+5GuB1hGoWpb7SFrclkDPwyTs/n1Yb7JL6+MysAfSgrEOandoTTzn9Q7dsNOg1kaoxuAB6WuM/UwEEKo6GOE4bL+38gBeSIoXtPhOJ7jXAbAegGUo+NoRXHdvARjP+NVO9TMdfSyLUP0k7/o7S0QmVDHeISgmH/ps/7dF5H+VAFP0rHXQ2S1vz3qJVXisv/a+BkKFhJwTVB+JyJtV7ImxCHkbcV3kV0VkmqougnAYSt49+w0RmVxuTKq6LorhC3bfZBF5o4t7djhCgooXzu2ci/Yy962IkJPi5+RDEXmnDO0Jf8vPfZY0Ox9I8kKAiXCbIsTgL07BMZsW2JcR3Nad6K3afeTuWwSMUUcIATAL6CQAz4vI60l9Sxjjem5fZhGqVrxY5npQsVwzshYrgAk8Orls3/n/oqSlxVA8AGUuQoLXRwDeFZHJXeQza7JveWeBfpGguTsyYkmCvphu3lbV9VCss27fvWclZW1P2txEe3QphBDPeP5eEJG5/H45930WwOci8loXxzGEfNfnUeQ5J/PKjHs5hFKg/vc/FpE3K+zztWiht/CeVvKHj3ki88rumXbi3fOV5BHr36/nlHB79vsi8i4Pu1rHKV82XxMrrO/S0TzP1ydVHUFa7yrPWQzBE+jncKqIvFoF3Q3jeLSrc5XwzFbKovhE0hfpOSvVh9HkX74PczjufCms6OTwRuSfSyMkwM+l7H2N/G92El/wDzxeQ8tpz1sH33/KZ7egDs3VGr2uRmOx+y+s5ziShICqjlTVD9mfQg/HZffv7QBjVwEmVPXsGtKMqmqe7xNVdZgvf9PPrfnZaq9L8RG66A9rtSDQmx9rF2lPuvEbmWpotit9qfP8tHRl3Jas25s02Rs0mvAbGTRbky81+V9F2WubvZan99liH4BwSEEzhKMfgT26R3dFOMnQJ3L16NF8zwH4nnNRFho0Tl8f3VqhkvUtYUNqpTE460EG88dPfpH9W06bL1GXVauZvzI1XQtdCZ2x8AAke0cKJSynSdfXpN8lvi9UCD/QnvSpFmvS3d/vKs3y87zrp3SH9irQRCGai6TfsDr++W7sy2rmJZFOKo2J85NL6H8S77LDqPI94DGJY0kKr+gqvVWiKbdfVkawTLdFlumSdNwT3lML/lnjfVaoZszdNIoUfJhQV+i4Wr7Ug7motfzQ7sruSnNXqz4Y/+up7DUAPS0Cvz1pFgO5qap+X0QutmN2mxC0T4PnTHjTMQiZ6rVIGLCWJy2eLiKPNiJcJknwd+O+fA9/s7u/2+0DkHpyb0/nrYdxrmX73d1x1Uppq/fv9+C+mq1/b/9Gd8ZYi9/ujTmqtXGgXB9L/ZYLe1wBoZTjOghlLw/mEeaZSspNjflHPg37rKdjqkI5K/QGvfRgLlIhP+pNA7WQvYba36whgP7CsoBQbHoPd8pL0zXUd5uQ0P6EUL6pVtZnO11vPIBTo9JszdZszdZszdZLPJ3vpyOcBjoUIX73tObUNFuzVQ+g30UI/K4lgBaEU5puUNXDo6Ncm0C6DzUXuvENhKoRtQ7dmAPgcCbQaLNueLM1W7M1W++zdr6bQWQeQtjKUgzhKDTjb5ut2coAaG6QyQjlo4DaWf8shmQggItV9QZVXaMJpPsceLaSdcsgnIrka1H2tBkQP5Euw2wfP22w2Zqt2ZqtrzTj4ZcghF4ORfAGXu5K2TWNGc3WbCVaC0Jd1Q5VfRyhnIfWeINaKZd9EepHXgzgYhF5iwDNAsALKd2slq2ZVVVtwG/743DrDZ49UP4rgDGobck6OzzhnEaUrGu2Zmu2Zltg0TP5rYj8XVU/RgjjeF5EruUlTWNGszVbBZBkZcm2YomzgvZO8+XOZqjqn1V1/bgv3bVK92IZu3NSsEaiqu/Xu4ydo42f1LhkXYFl66ao6kp+/Zqt2Zqt2Zqt7oaSkv83W7M1W3JrQTjtRhCO7XwO4QSmWlkZfbPi2AWEYvTfB3CYqt6HcFrVHTxaOC1WaWMiG6vqEQihKI04UrqAEEs+ot6KFUM31kJIMvEnvvW02UEIv2TB+4ZW3Wi2Zmu2ZltQm4VruP+bnsBma7ZqALSLdcqp6rkAruxlQOiBdBbALny9rar/BnCtiDyFzjX6pAFg2sDilnylht/VySKhPBno7winf9UqcdCUs5voOsw2wXOzNVuzNVtDQXQTNDdbs3UTJFqx9etQ/ZnrtQDSBqjyCMeQHgXgCVV9UlWPVNVlRKTAxEPt6slQtcKTro+NfNWzWTLfCQhH8NbKI2FW7I8A/MiAenMbNluzNVuzNVuzNVufA9C07ArPS/8ZiqEK9QA3WRQPX8kTXG8K4BwAE1T1KlXdi4ex5MxiXkcgLa6PjXzVR1soeiO2AnAMaluyzip4HCEiHwHINKtuNFuzNVuzNVuzNVufBNAE0XmCp4cAnIvet0In9cWHd+QAjEKoO3wLgGdU9aequnCDLdL9trnQjREA/sb1qFXJOgvZuVxEbmhW3Wi2Zmu2Zmu2Zmu2Pg+gDeQwmeAYAA8hJBnWOz7VEghbUAyfKCAcM3ouglX6ZFVd0lukI6DWtGpWwMpI9i5Y6MYZAFZFbU8bzAJ4B8DP7Fjw5jL0D6WrqcQ2W7M1W7M12wINoBnKoQzl+AaA1whkG2UptPCJDIohHksgxOY+p6rHq+pIWjKFwGwIr883QVrZeW2NgJCFbnwJwOGobSUWA+yHichUFI8F7y8gMsPXAgckRUSpxIqbh+yCNBduzM3DoZqt2ZqtL8iqTJNX1RhAUyAWePrcRwD2AvA2gVQuBX21EI88gEUAnALgeVX9tp1wCOBMAP8BMIBAsRkmMD+QzSNYg7mnVBC8D4sDuADFWOVaNAPi54jIfSxZ16/WhImuX1SJcWCyXwNJjnFRVR1GIF2Ikn4XCAbtxvzFKatNVtNszdZsKePX4nh0wbBec2Z6Z7LtEI0VVfUFHoDRoelphehgj5tUdTn2uVVVD1PV/7kDQArabDZfp0RrbO/X1/jAlDzfJ6jq4P5mpbWxqOraqrqGqg5MGl9/Y1Lu0KLFVfUtVX2DlXOeVNXHVPVYVV20v409KVyFNH2Vqt7BHI0VItoQs073s3nINkN3FjxMYDy86W3pszx7J1V9RFX/oaorevnfbL0Hoseq6m0OFOVTBArzDvB9oqoHuP4vparXJAC6BbHZ2J9Q1QGeEXKuDu2F0wZzqtqmqpv0x42qqi18/yHH+V9VfZUKw3Wqum9/BNEGJClEnyyx/u+q6tb9VIEQByYy0RxMV9WjS8WG9zfQaZ6WprTs/9bLcsBsQZ+bNO9rp8yPJUbyvOrQ5jrWQXPh3791k9+RMquuB36neoImwJlbY4DYl5odnT2LJwvCx0Cp6io8VjtfwzW1eT6+v2q5jjENU9WPS8zDg6q6en8DT055OITjbOOa51S1nZ99rKpLWEhLBTDeFwTQQFVdOGEODuN457l1N8G0tKruoKpb9HUQ7eZheVXdTlVH9hUQUQfLbEt/tco7ObEvDVJ3q+p5qrpymsGX5y29RZ8RzsimlT75vnWE36z9rAmie9/KYMxzJ1V9OQJKhRRZWQ24XcpQDiOerVT1/QUURNtmOcIxfHGM/8Eaz4s951Fbg/4qXB19HeFAVN6BSWUo0UqlgGQUM93CVybl4zahNExVX0/w8BiIPobXtbpEu5akJJa00okDyn+gonmXqn7N8cZBzgpt6/8kx/1Pp8TezPlKXShTOSUngda3dQrSVaq6Sx+1GvYoT6HMfu5P3iYDz5sneHA/Y9J5qsZcQWGveelb8raBaVWO3b7dVVXfc/zajKBzVHXZ/mbkSTNYGEVhMi9y1xdSYm01wPgvMskB7PfKdLEvSCDaxnl7DJ75/69rHN9u1u6ZqrpGf9dsnSBuUdV/J9BWG9+vKAEkW3oCalLCD/Z0616IFOubKjxjiKouZAIojUzcAeiTIlo/2V3zc6c4FFT1PWe18wrFyWm3VpUDlU7xviSai+tUdXiaLdHsW0vS3Hd1n0We2e1U9XuquodZ5fsDEHFK8lhVfcl5l/KOnueo6tpp5PNUbBdW1cX4nq0Vj3EhkIur6vMEpYekdB6Mf32HmOhsx6NNKdoxzXyp34Fo/r22ql4bAee0AGkDhH+1zcT3ZUpYzPpr3HOecU/L+FJjnIuNqATVcs0MPP54QdmQTtAMV9UbItoq8PVBhWcsRyF8uqr+RFXX6QsWLVVt5fvN0frb+8MM41hFVbdQ1R+o6l+YU3GLqk6kJXOCqp6lqgulAYB466Rzz6/NMKgO52VYmdccFClMl/HzJ7n+bQQdk1R1cFpAlvMsrmox60m8Pgl4EDh0ODD1LS+wU75nB6vqZnRrD6yWV5my7P4/MeJ/b1m4Tl83HDgF+aAShhJb97+kYd2dXFuBSb0vq+pkGnM+5V48kQeF9Wj/ubk5M5qXn6fQIt/ijGVnOQBt6zfNWaCbYRx1AgweSG/JKhi5CEjlUwKij2I/jVGuQVBZ6OfVOWw9DoiszxkKkBd6KXTjzphG+vteoGXZrBJXORBt9DVTVb9Egb0HkzZPp+XuCX4fKz83py1+2leViKxwj5SgpXkMe6h2nz2nqmPSaslU1f9EQPlH/Pwnbvxtqvo1Vb06ElTKNR2QpvV0CtxkVf2jqm7iY73L3HMHxzSX4z6Le2CgD5FIwRgNWO1AxeaKKAxxQqw8lKB7T+9rkM95D6zJm1do/UwVDfcgVGUQlcc/RXLd3p9Oi9LL98VYDahUe1ZD+c1urY+j/2VV9QxnnTdlMlWeVwf2T1bVH6vq+VHOxkNJ/S3F65uttlYaz1Q2VtXLmd2pKQjvKDh300YRiN7NMYNCPwbPV0abyN7PrjF4Nmv3ZxTG0h83XcRUkqostKjqUQlzW6hyDnPRfvlUVddvJEN2VtikeM/lnTu/UMXYTMjk3P4z0DmH157UKO+FE8JbqOppFLQrMgb0xwSZPlTjNF5/nhvnHO1cQtPiRY9KY6ykG/O5br3eV9VjE6zOPqHy5chQcWC55zd4z2YYKnRZgnxQVZ2tqkdSEZYyz1qedDGtBP+0/3dpFA1XAlNdWQ+33gtpKH1m8zbP7eEzNSUHc0S0uoOq3qiqnzveY8UEzu+u1dzJ0KNUdRfndTSl+k9p8sS4/v5QVfcnRvP9PT8KLywV5tQM76jHpiSTOS7S8r0QLTQASI53VkJzO59eJYgspODVVTCrqvoOGZ9Ecc+79EK4jc3hN/vyZvNWCe1crq2lxPWjCbYOUdW/Msa+UMVcfaCqH5KpdzhFLu9A5mx+dl9vW7O8whPFdcd1j4cwiew3tDpPLREOVQ1dlbrmpRSAyYcdkJxeRajSLWVyCf6pqsunnOYz5I/nRn3/cuS9shKYa0bWyNdJL8vzGc8xTGfnFCoMZ7t9lieQsHFsFYEOXz/3LipCWiYEsD1y5acFRGVUdVhXwJDzqG1GD/MVqvpNVV2Xsb+rUZaMTJnFNeZZhzmwqJHVPNPN3xhMfj/KJRDbb9yQtrXn+9aqup7zHFl/f1XG83C4qv7KVVxZYOq/O8NRfSrsxC47CtudWBHj4wQBlK8ziLbSUqZpDaW7rdCP4qG9xX8X7ynga7SGGr21jAG3+b2mv2iqZZKollDVfWiF+o+zNJYChjbHz7NSxy6quiSrMZxZpQdkuqoO6S0gEim/LSXGfCBDU96tkv58m8pqHN9hJvhGjLldkbHR41T1Arpd31LVPzYCdDnFaQAVoXwCjcdrvBH31aSEPfWcqu4TCSTjPRlNWekzN/7T3Fju0oSDYLiePpN/koZqPtMSlPkfNJovuDjQoar6N00uw9oee3sciFzVJaDPLcE7826/piKxzikCx1EZ/KMWD/vJVPmMoT7Jl59tQ8X+HQ2VHU6KDRApUAiXpMdhrguje4OK3R6lLK1VKhU7abFE6+uOR7Sr6k5pkoNuXw/n67+RsvdLfr4BwwyPZLjOCxEPP7ScnOhv4LncfrImvfTjGQDij2xmTN3uAPYBsAuA4fyqgHB0dKa3+sPfEABvAVhXROZoOFI6p6pfAXA9r8lE92QA3ArgXAADUf9jwYX9GAbgEgALofIx23Z09tki8nNVzYpI3r1fCeCb7rpaze2HADYA8BnC4msf3TjDAczhXA0AsCjHtSmAbQCsCWBUuUdE62N0tJ2IPMzfWAXARQB2dNfNAzATwPsA3gDwMYC5CEfSPwrgpt6YVw3Hu6qqLgZgiIi87fq4M4BxALaoMOYXOe513NhnAmhl/wsAThCR06tgWkNFZFajLDU83nZxAM9z7fPsfyuAl/m3JXjmeM0SAF7iHADARwBOFZGLu/rb9RYS/vh5ACYURwB4FcAiAN4REQNcy5GHbwNgVwCjE/gmEj67XkT2a9QYAWS4n1cGcBmALfl1B4DXybs+BHC1iNzn5yXaIwsDuBfAeiX4YAbABwC+IiLj4+c0CkBz7HsBuIUfTwVwvIhcmLQmBh445nguRgE4AcBRCT93uogc24h1LrGP1wVwEID7AEwA8AmArIi01WA+TwNwG4AnAEwCsBQvuU5E9m/0HCSsZ6uItDNZ8L/kyyarpgFoBzCSOCem64LjDf8E8HMR+ThNY+ylPSMAvgtgWQBPA7jdjj+vy7i1xDG2rAjxs0jDqWU8brmwhv1Ng3KZ9k8n/L79fW4KFrSFLv9q4kwtKWZIQsm6A2ocuuGtjXv1VetzFCM2TVWfUdV7VfU1hlEkuWnbI+38KlX9KhOw/hZp+Jc7d9B2dIdezJjarzAEZDlapTP1FDR8X4+WpEsY1/eos9rErY1JgQ/SCrkJx/Geu+ZCDaeA3hbR5Y5RwmXG7cGWFNCBT0L6JKo08IiqLuJinVVVX+X1hzprbF5Vv0wX7/q0rh/IOTqR4QP/YPWi81T1664qR6YRtF8itv0yF7t9ntsPN7ok2YKzyMZ8/DNVvYdeh0GN9Cjw76+7GPt3Gb63doJltWyZOw0l3c7U4pkCBefBnKKq66WND7pQtJejEKPjS9Gd8avosz1V9cUET6evxLJkA2m5ZG1vehCOU9Xb6Q18QENZysXdPpBS8xB56UaTpw+g5daH9eyelgT6eA0pX86owvs8lyFplzt68bL+LSfv+9sJu4YFRpDX+TZeVfdsBC/rdPxtxLzHaaifW0ioXFDrihwFVb3FuWJaIgGYBKAvYj8HuuSxer3MxTuG8bLlALQR+DwtHp3tS9YtzY1ey3AVm6OL+yp4jgD0VWXmtj0hjm48gdGS7llDXaUGEypXuPUYWg2Q49q3dsfN2EWhOpzAKCl+d16kJEyk+28Jt38vdtf8T1V3N48TEyB9wt0/y9FJSty/BuofcOO61uJHmZhk6/o0wfb/uf3QwXlo7wIfe0VVN623QIqE61hV3VRDKcUzWVnAwNG9VL7H8NqL3dg+pAJ2EF3B+zKZfOEUWN1AN/617Otj5PULRdcOJY8dUI2Cxb+PiJQmVdXv8btBKeNvJgOucfvRwO/6CWMb7v4eQMX3thKGLi9LHrbqI3VWALMllJ5VNNRnf7DM3rs7KUm2xG8NII/6mqr+3inbs/isz1V1qXruYy19YIwPpV2CyvubFTDEuwzx2cjx8BnRPR3ufZP+AqIj+t+Isl0T9ri6EMNMw5hbgna7lSsLVMv43DhmcRrd1R44jSXx++uMSVwYC5sGCIGRVQBo6+8xXqN2Y7yjF6puKAFVKk9X6yqQ0FCj2KysOVdZxM/ZHCaFbR89w2Jb90hQBKcZ+HBrM0A7H6qSqSeAdEJ1zWg9OyJF4V2WP1qeykKB3qNtndU5T9C4rnv+hRGozKnqvWlluE7BH8D3DZi3cW5kwVmPFhijhc/cvOW6sHfaqaCYkjKpJ6W1uqEsfkVVH1LVn5LvlorlnxDdv3fEc7auYk6lAWspNBrcwHjODRPA1a8Z4/2aqr5NhejvFsOaBKicYntbpCQ/lGQNTZmB4LwoVldV9fDY8q6qO9Pjcjnj+ONKS7EMmEaPxSINsc515sHrqOovqADPi2i1LcGTeArvXT4heVwIIo9T1Q3c71zpkmNXcB6YFxpZOShhvYcz2fvjErgq77xrX1LWx3bPKVWpy+b1yLQazipVyyoh/4eTV8xx8zMxoqGcB9FpGaRH/9+m+7Q3QjryUWZ5iwMS10e/2ZcAtPX1IU80biP9pMbzWXAAc5u+bH2OGOZICtIkQPQJGcoaJbR8cx8OVdVbE2hpI63BCWi9QFsLc2y5KCzlI1oUR7t7/lMinKUjAh376/wnE6oWaya3NHCtM1FmdabMtVtRUTiCVuaJjvZzFSr2fEIrxvMEZhOocHxeJjzmp729l1wFohNL9OE1Zt2P4/+/1c4HVHzgaPo4Wm5XIyAd1EhPQkLW/JAEF/a+dM3OqsDjblZXy9nKfPE5QxwoMTp4m4rIH1V1yyQekQIA/YeItxU0lHPNOOuqMPzo/QqJwb76ypoNWutBDCs5ht7DCSU8h75N0lCf/RBnaV2Rltabubai858+OotydEkqXXYYyxoOmN9ZzzWnJ+j70Rrb+/b0bHkrauwVszX9boKVfSOOq1DinvdN6egLhrMyXk9b5w1ceJKt9zeolL0WGcVsDnZN1QCdUF9Rw+EStQbR5n441f1mC4ngR9E1fQVAm1VgGhO/OlVDUdW1GMdby9AYm5vT+zp4ThAy20WhDB/SArtkRKutbn7HRptx54RY8x0cw91HVTdLAYi2Mf8u2iMXqOqi0XhXjTRzb3270F37dcd4jTanq+qvY6U1Zeu/mIYDob5L6/ljjAsv19rJaF+kAD/P7bNJUQUOC8VammBzUzLoPzAu830tHvjUmwA6kyD42wgK9o/c9xNdJZ9tnTXGhMjLBJIzuMav0GU+OEWVRYYzLvUiV32gFLiyMKQHuQeGl8jhObyKPJK7tHgioaSEt50S7dupGp146q7dMbLgJnlzX9LiCXatdfSeWR93LdG3tgg3fMxKYLt6T6B73lnu2rPdXCzCOP4/uu8/UNUz3b3rO3lxZT3kocMFD/F3946U40PcGs9LoPN8JMf3d963DBWT5xMs1jk3nxum0Zvo+NueGupbf9WMQDp/idoW542bHtHLNu6Zz5Qwrt6YRiBjgxqlqo/3Urm1GxMYxlaOMRT6EIC2zXuoV0TchniyxoqIPecZFxfeL+pCRhb7lwgsx0YgyCt6B1PQDnTJK1kCsTiM42u0lHjL1yMuBrEhrj/SyhjGR16pqptH47X9uFG0P2xsM3j/EFX9fYLVKsfyUad7N3q9Ga9bs00Zr7uvqp7A+NgJWjwgpRzdz2Qc4VUEI2f5RDQK3DiPoqoj7TXUax9UZyHza45lgxLXbcY98IzOf/pcOaVi4XqGMLi1XYwx3EdSMbk7sqQmxflPI0g6QUOd3MVK/MbiBM6PJfBhqyndEZXH61DVkxsNoh1fOyOagzw9Jf92YN/nzezB0L+PI++Kxcb/sBGx7s5SPsTlHySFUD3I2P3WMka7FiqCxtPedPkOJzCue2U3ZlUeWc9rNne/+6c6AWhbzx+52Ou1nAFDE3Kd2jlXBziwaOPZJwLglyVghg7nid0gDYazEgmeJtNWc+F17zFUTWIsx7BEjcDzas6K/68oYdYbhp5NK5Axob20y4avBYi2Z7yQwHwXdYTVVwC09fGmaGPZ/J3aC6EbebqgG3o6Xh3AxUBPj+5zez+Tc3KVu2YA/949Yd5nRMys4JjfDmmay0hJsPGOIciM48L/xrjgpyMhWwqEXmbW7TonG8V7opo2g7GUZuk5m8J0HC2Mj0bVRL6dEG95qhZP+ZKo8ki2URb5MhUHRlJZOojhGzNKCGQTqtO1WPu5nbzhyHrSs6PRDUvwuraIJj+i4rCfD1GKhHCGc7EfY4E/TbDAlstJ8UB9w0YCDlf15s9l5EFBVX+ZYFhaznke8gn3T2Pc6MA672dfs/0CFxY1hZ6g1d3Yv8Xws4/oJTnDEklpQfbehPdYgWEwefPFtMh2uD3wA9eP7d29dfHIRrjAQqpuopI3JVLg7qSibPOxvLNIG43urfPXgE8Cz++7KjMtaZPbCTJruyju/d8uTn+Uk+EWjvopZdniWqztXW5vP5hmIGMC72c1BIF5lxg1ICLGrIYi6xoBhLQCaLMAfkTLiyRY1Du0tqcNGuEcnQYNtA4CORtlaNvcrhu5Qn/mrtmKsa9JgKMtElg2nzPN8quNL/+UKTMfpyaEpjzrrOre+tZO69VNDmDZdy8zM7yeSZPGT75bwpLaQWF0i6oeTyXIMuotpnuedi5ZtbmLHx1Mr4XnVVdUa3FvRCyhFk8fzHBeniA/yVUAizlabtal5Xx5CteCS65cQV3Jwjru2Y04Bk1IfLqFFrhR7r5FNBwKsrGzPAoB4QsJ1vWkChTPcP520s4H6lgC7VqN8rpEeRrXJ8jSOL55W3f9yeRNSTJ0DmOGjQd+p94yIeLNqxIwDXZ0cFGk+PhmYPfAiJe/y89/yf83JQ1/7u79kvvd3d3nx9cZQGe4Zwtcp9siz8KWCft9m4SKGtvx+3PLgOfXXIhoS4PkcgyQl2bI2NoJfMD4/b9cWI8VPbjUVSQxL+lcZ8halh7GK+glfovhTvOi0M6dUw1iyACW1OJxwYUaAej/ubgYb/5/NCHbMo0A2jO9+KjdDDXoiTUOf8k7t1hV2a19HERLGdfZ1glurREM/WivYKWaFYVx5NzGHpXGpIwoQfKGCkqZP0Y+44Tb67zHLEX/bJCVcnkqytMI5P+uqt8ngBpa4t79EsZ5UfTcCx1NzKO1b1kKrIH1trh31dvAmNdS7b1ozedosX5uJhK+83x1h2oViBq7ttcnL5/CfXVanOjGeNhbtFjnvY1KwOZO/vyqTBKd/f9PdeXvXOyoCey/9Pb4k3hGBJw3VtXrtHNN31LJdr9zc1iq+sZtzFM60MnK8zlnvtxrph5gMqo6cVJUOcH2ZFuUKGtg6aiIL11GPjxbVW/nNaOdpfczU6z53Zfcc3s9hyFBcXioRF7K2c4z2uIU5e0TaPhw0of/zNP8o86Y0CgvSlIC/hLkRW20Jg/wNMH3LR3vStrDuSiBu6WEB2cM80Z2UNW9SoV6IYWCW1wsdE+t0AUX5zI2wfR/Vx8B0LmIObdEAuTPJeL9ehq6MU1VV22UpTRF9DjGxVaacJkQxUNqQvb3qUwg2y0K47Drv5JG91hEY4dGAGEaNfR7qOj6PTYsAYR2OAvJqEYASyo7y2n5gxN8HfblorjRORpO5bMawn+I+NNMDbWTTVF6UlVXT2vGugPBOxAAFmhxu5Wx4otGscSfxKEPtAT5cIk3GV9+nBbLhkq9xsK/l4nA7WLMW3g4oWqK0ew6ESj7lrNov+cssuaRWNkpIl+O9vN4rWOJTx8i5KzrF+n85duSFAEzLO3Ie3/svGQ5t7ZH8vsVSN95b32ttCa9qARmtHhQmPcYeF48nTH9C7l7T+B3c104w0Uc+0qc09FaLNn5vE8sdTHHGlfEqNOevSPiq7ZmGzkPU9aBy40T8FC5/IbLzbDQoDwdm+cjyZ9MSRvCz33ezf0aShJLFHo4JcIxHVGUwf3Rb0k1nrPUYyA3oJtqBKDzLgZuoVh7p0Ui7QA657ToEc5Sb3O1T4I7vVaJg4c3UgtNGU2eWQVN5p27ZxH3jNFOKOfda+c0zq8b81EUotc6gTPR7SVfx/0NMq+lrCqDo2FlPHXd68YmWOqsrF1GyxyoQEAxxylD+1Aher2CdyxWdrMppWtTkC4j8Fgn+v4yN6bHnSKyIRN0Xi8TAz9diyd41Q1cuP8XJ23GrmkfkvIPLXGKHj0JO9BKP8uBsksdgBtIJdqE9DwmmIoWa4vX1HPnQMJ+nr/ws4NcOEkSn/KGmElUhA9z9x/lxmEy0/jTWC2WSOtgnPzWVFA2JpC9mErkfnUC0SYrv82QmveixLATotCdVudNzDlebXR+ort2lFMgH+ZnBkgPbBCAtv16bQSglfkomYTqMQtrsaRtoYSssv07WXkwUCPBoluns1T1Lv69h/PW7hyFaPw7CmVdhrKqkOAVthCr9Up5S7RzGctMn/K+u0m4scYAepIm1CzVzoeNpBVAW6b3NpELVigoPtDeOW3w3ws6eI7me68oHrhAS+OvtHjilwna55w7LcN1mhzN72fa4IMIKuzBb7CfexIQX+poxNy+f3eMaSZB9Keq+qqqHs14aZ/INbpBFuiqKkQwxm5rWqVO0vlP5dIEy03sKpzL2NM0W6C9tVVNUCUoEDa+dxjK826V/OMtVT2w3vzDJQMOpnX4CueKN0/BFZpQUpKeokWjUIh/uDHNNm8cv7swAubf6Yoi18N125/jGMbqAzeUAc4x/V5BZXCmhkOVTOZs5a551lUmWDQKdbRk2xfKVLI5ss4gehi9DB9w325L5efb5NvDo+vHR/z6HT7DeL0/aO2uCEB7q/cPGwCgz3JWZ+v/1ZHy+C1iqPe7IO8f8Nb9BvImS74+iePcS1WPdd8Pc8YoS95e1e3/QQm5KfEeOD6tnt9abYhHawygX0piZM61l1YAbYv+22gTGSP9vxpX3cg7bXQpTdHpWikA0PtFMWefqupIXvPNKMzh0UhRW9Ilt9havZrCsZp3Yylaon4RMeYOZ2Ec4sI7SoUOtUd5CKNSrDBsqckHnvgqJLkyiupbtHqtUkvQVOO1zbr3IbQqFpR1bhm6sierGnxYIrb/v3x5T8pUgs3DaN0ZkpIxj2RS0CNMTh9dYm8PpNKzkjNObBWFZ/3SCfDzo+o6n3HsB2s4hOdEzuHFtOzWJKRFO5dzm6ThMJfpJeKW45CVj7V49PgtvL/FPTNLQ8Ap7ve+osXDJnIllMl28r04gf1bvQkutfNhMBswAXJHDTWcP4z6+ABDr4y/XRzF7/+MzxwYKY+qqndEANqHcPyojgA6Nmz4kIS7qQxdrJ1PISzlKfMJr+3OYvvLRhvN3Dj/4ejr2Mg6fW0ki7eL1mhb0mQ+2hcTnWJ0QM1wXqO1jkh4L+Yy33sakmAEdmuC9TkbJd6lDUCbO+4Jl6jhQzcOqXHcs3/W/k3r83wbOma6Nzs6OiwC0HdG967srJkdkWswjWDyfIYvjHCga5fI2ro5Yy5nRLHg7WXCWkamcMwGIJYl0OpKnkCBruPDkyyhKadrX7v8FVrlSp0+9zKFkoXnXB8JsB8m8fMGy5GNGdu6nfvuy0wCvN6Ssfn5QVR6W5zn6Cm3zq/zeT90lTq6IpteU9UlajEvOn9N4HwFA4p5J3ePLM1Ww3hAZHUfzGe/GMmFXBVhghYnPqNcklYvWCx301DabkpUhaXdJ8E6+Xqym7spbm2EPO8d95x7I3D2NffdEXUE0OYpWYZhRT5EYV5ConquG17pExtpmU1QEK3do53PKDgxkrdbOlls++PQBAPIuvSMKj1Ku3hgXisg3ZB4Dzc5h9XQqmpg5QzHGG0TjY6CzdMEoEfQTTHHSrZEySIr0+pTy9MGba6u6JfujZ4J4+VcwpzN08FuveJEu1simt5A56+pemeawKQbyyC6Ql+JkjNuj0CTMa1jExS5di0eZ11wAHpE2gB0NPYsk+Me5f77iPGV97jKQEkVK25ljPwmjQSPFQTvd+l+Hk4r8xMJoV//YRLgprSkdrLC8TmbOAFdoLt0EIHYAJeI6V/1qMhhVtRW9sEfiLS/FuuW+2a8/jlnTRyqnct72eFBs0us/UuUI+0J1Wp8rObjfHaPwnpcbOZA50FtS/hdv7af0HLewqpKyqokPgFzddKwt2C2lQBhszjuqzUcmHQ4Y1PXpSK6cC+vs7C/ZzBcTCPg7NvbLpzILMy+NvwjkXXzWxGfuycC0F9NCFWp11He2cgC21EiidJbmJPaG4wdvphJeadpKOPW0JBCN77Do/3X4avqRAnqnQB0JHd/4PbBY25/v+wS4neOsWFXGeuxGg4MWDrJKl2nbGIb+Bhqf7WK6c3F5nrtXD80n1IAPYzg+VeRq9EE0gO9ELphsWBjtI+cd19Hurww2rAzzWpRAkDfqp2PDt08gSavSxPYiiwcBVqgrMbqntH473FK6N8cDb2pqr+x2Epn6VGC8mFpBNCl+sTxfYWgo70KZXWuS6LKpmVM5OMvuVj0eN+/qKorRfceGGW7txAgPxXRwh7VrGm9ZIn7vQF0tz+dYCQwq/ARGkpVFUirR2vx+O+OBAAymbGlh2ooV7g7cwPmOgAzm4B7pnONW1uyFvTv9upS2rl2dXw63xcu/gh4vOfA5LrMZZhTIvTKaOZWDSer7kWDwsAGWymfLRMuNpfJgTurK1Xp5u0f7r7Y2HG3s6Srql4TAeivuHuPaRCAXo/9M4DZzj1ayWNmuTfLpZX/Mv78fYcBjYbHuWuX5j6zMe0fJwW69fyhKTvuN7Zwsnq2qn7T31duf7Z07rMKgK8CWB/AwRpOuPsHgMdEJBcvHAAVkUKNJy0rIjkO+HIAywEoAOgpsFAAWQBzATzJz/L8rABgHf6GfZamNgrAvwCcraoZEcmrapbvvwawfQ37rXwBwPdFZIr91oJufeZ8Lwfg226OAOBJEfmfqrb4feJau4go900OgJXWKrjnTOa7pJD2BMBgAB205J3PvguAGQB+qKq78fOV+NmlAI4VkbluDgeWoLPUNa5XBsDG5A2rAtiBvLFcK7g1HgRgBa57q+oXwy2ISKPH3sF+LuZ4ofHZIQDeMg8ErxsY0XOOnrxN+KxWAKeLyO28ZhCTtYYDWBjAUgAWAjAVwAQR+a/bVzWVIVy7xQH8EcC7pOGdAaxs/ef6tAB4AMC5AO4TkbmM+RUAJ7jH5p2s/BTAPQBuAvAIgGnkvwcCWBbAOwCOBPAegM+4F9p4/yAAIzkfk0XkQ6O1HtJqgeP+gGXoTgPwnYjPPMh+AsDDpMkzuAf/BWBZJlPt59ba+FMr5+D3AO4D8IyITC+lqLj71OEE7eW9ejiAE0mPIzjXAHAlgFNF5I0YfJKftwDYMuGZOSo42/Ajk60fJchLa8PqzKPy3D8vEAecw3USzsWfARxKmpsM4C4AawD4Cfd0K4ApACYb9nLyRwHkG8inDIsdTt6R4x7Kuz0Jytz3aVHeid99RUSupffJeK3N1UWq+hmAh0k3rSLyuKqeBuAkyrkrNRxXfoKIzHLKVjIda+dDBqYnWDKf0XA617plXGXZ7lipfWkQ99mSUUWMWlWTKDgXjUQxxH+PrBINt0C7+RjiE64iq3lbjUM3clFMXGtUyiVVrwa7k2yufhW5BA+NMvL/62MeGaOnkVvt2EbTWYnx7u2skiMZvuDpZC/SyCPRvEznnhrikpNOd3Q2SYu1PNMWwmFj36lEaFM1POkddSdUluK5DRzbOc4CdS3DNJ7V4qESP+S6xrGeBa71WREdzKP19Tp+/wottEluYyuFuExvrL/Lvr8lgbd9kUhO66E/dXQQ3bmzXTKetfFMJlsi+q2FWOJu4RTQrQ/BWJdW9L8wvv0Xbv3WZ1UDo+enXMysT7Ka7azzWyf83hJ0i5/OxOkRjfa2kF91kF9t7bwPezNxdB9fhYPWSp8AerajhyEM5/FhMUdEFuh9HI2c24jxuz19rOvLeiWu/XEU2jK+kfyoCgv0oy4iwMd4rxGtw/6OfttV9et+fhw2zSTg1xaGQD0VhWW+ruGQrSWrXYCvRmAzjuHK0wV2rqqOi5lJQscyUe28siCbdQqPYoZ+LcGzf9ZPYtM8N8q7kRszNQA6wV1lAmJCL4VuPNcol1yKLdDmAjov2mQFY1Yubu7QaB/ZZtyC3/82AUAfkjIAbeM9ziWO3RvF1h3KJN/HneswDrW61PGXGEAPTimAtlj3VaOyZ5VconkmIh/keMsazJQ/k6D1wEaGrrh+LUZ+v7z77iA3nn9FfPn0BF6Tr1AuLeYtHZECMlHDgRw1re7jxthC170PAWzn/huZcJ+dxngVY7vH8+8dS4Ei9n01grObVfU+loY7VFWXjWiqkyzsRRmRSfj8/1zFnJ8QhMShke1uLS+n63yuFo8iH+Se942E6hZPqOqK9aZtpwR9iWD/l47GT9dijXJ1vHhXXvNyZDjbJQJmm0c0u230/R7uuZc0SoFwc2DlGod6rOXyEY4vlfyeUgD9eKT8FjQcZtMSGdNaXRiPydXfJym2mlD3n5/vnGAcU+YBXKOqYxJpOyG2M1eizEncPuGm+TOTUrZizGRLFzb7CtQOL47qFNYSPFsSxRRfQsjFEo8rIxBSAaB9YhPfz+qFebLxf52Ji4vQwpK21xgK9eENAJRnaeejbyc6y3NLggVaGZc4lVaMJ128lc+cTtUhKo7Orotow97voPV5WkI8aSFSMiyZ7g/umtQmEUb7bTlV/SuZ8+Oq+i8ndAsJ/OVMZoXfxuSceQn77HlV3TQtlh/tXMrzaNL2fzTUNL+xghIxp8Tn80gb00ok3Fm7vjfoPhrThrSo/8f2GT9fS1W/p+EgmC1ZkUNV9dvl6JKJl7tRmX61zNg+5TVjGwEqtXiapgcXlWL3n6NF/XIfE+yeuyqTBZMqclhc+BZap5KnDjiuRSPYihz7ma4ikCYYLGbS4/54QnWHWNYewDl7gWvv81l2jZVObdxx15kq5NepEYD+W0oBdBImjT2+2eh9qyih2XJt/khwvExcYYP7Y3HGkf8uQdZ5fHVyPFdmhS3wwZuVGI8tjLqXABjL12YAvs9rpgKYyjiTyQgxNrMQ4s4UITZpBIAlACwNYFGEGB1ref5eLRe0wOddISKTXfyTMg7mO258qWwWQ8t+7wzgZ26uatXsWecCOKvGz65ls3jv+wF8s04x2kYbT5H2bR88LiJt3FSa0M8WAI8D+AWAewFsGi8tQlz+O2mhQcZT5smQl45oYx7HtB2A3d1tLQi5BTcDOAUh/tIAg1mufHx4FiEGL22gOcN+57nv3gVwGL/fAMC3EGLyNFpDABjNda7U1gNwjaquDqDN4nbrOb4oVj+rqhsB2JbrCgBb8WWtg2uWAfBfAD9HiO89GsA4AC8B+A+A8QBeId/vcLx3GIBFAKxAmhqDEBv8b8eja8ovTdiJyLMaaj5/U0TeI5g4iTx0cDTG2QAes5hHVb0IIWb5TI7jmwD2ArBMxBsk2vfgfT8BsCbLxuXrtb8ZF215G0tz3uH2nOehlyPEp7+EENe9DkKeBwC8znlcGcCPARwCYCjnKoPOeVQdlOfnks/VY6wZ0s4eAJbk63JHu5NJlzuS5qyfwwCsghDTvRnn47eWX4QQ/2txs1er6nsA/iciM7mP1D3L2rBG8i+ueZZ/50vIr8HR57PTCnn4/giAH3KNWwB8COBSw602Vu7zR1X1KAB/4ncdpIef82XYdDaKeSqDuW6j3d7IRO/G+8bEnWwhMy3Q3bR6dGPSoCRalIL7u4UdGe02bLWAyJ5fa03ImNsMAOcY8TsGuQaAPVFMMkxlc4rOaAB/LbEetWqLom+0sXX8rQLX4A4CiJU49/e7tSglMAaKyH2qeiqA41FMurL2MYBJxgRTNL/DASzOvz8AcCOAvyEkoyzhhPDzAC4TkfM1HJgwwI3xOQDP8hmzIt6TqjAhSzZxe24ggNUIKncjwBwc8axsBd7TTqXjEzLwDIBXEZLQOjzY60W+kUVIgMmjmHwzEMDWBL+7ICQXeV7yCZXFCQAeJug/g9+9iZBM9yPS7ZoiUs1BQK8CeKgc4K21FcuAhIjc5+bjPAplEOiP4Lq0AngRIYHSkhFXQ0i+24ff2xy1k4ZN4bobwF8AbO6UqAJfOwLYSkQerHNCtvV1fYRESksS9YD/AhG5OZq3bzn6XYuxvYcQaGgExGcQUGc5H0rZP1JEptVLOeTeaqGRYgCA1xCS6K6j0ex5AiBLnvsvDRtTyJOfB/AfD8wiReRxZ1ww/JDnHrb5HN1oI0gVtBXzq1kple22Bk+yj0M5x+eIyGfxPnIg+nwqyGc7OWTjHu3WqNRvZhKwaSvp5tp4fVucBrcZhUNXKl7EgFcrvMcbW3oJNCdZAU+n9SHrJrugqkdz3GmsvtFJ02a/z0OoTNKb/U11hQQ39o56gisy0lmq+gMC588A3Emm670BsVIziwz3RIRKAF931tgsgKdEpL3WFQl6KHgVwTNkAPoAEXmUQmSmU7R/DeBM7qUtaX0yHjIdwI9FZHbErAsEz0OrUD7qopxyfUcSLK0HYG0A69LS2Or2hdFeNkFJf58C/B2CsElUjj4HMIegK1PPijYELzmOs5WWwS8jeA9Wjy5/EaEqxcMIlZc+dXM0kmPM0bp3Mi09LwDYTFX3JcCaBuBRRyuZEnz/C6FVa5p3oG24ql4K4EoRuYlf/4bg+UkAR7HP93JcwnErhXABwP+cDLHxtzjhfCNBqB2E9CQViyHRWMc00Iq3V4I8ziBUCrmPVsuMo++V3T7djS//zOkIlUhu5Pu9ADZwczPVLJt1AM/2/P86YD8bwNdFZALXZEMAazq+NAPA12hNfp40fIf38iZYdjPu7xYR6SDfz7n9P9wZ6CQFlXaSWns0b9NSaX4uVpZ5T1WfoBI6GcA/Ig8AEkD0ORpOm/4jeTicJTnJGCyRHPJRFlkaQA6lhbuTjPbul+3KoPCubti0xDQa43sKwLncBAUHorcE8A0U3YxptT5bf7+O4EKudehG0jqmue6zOstPIzb1A8zGniQiU21TuTJlrRGTmmWMl5acxWnNtHCIBx0gTQuABkKowgAKnA9cmMqbCGXdBMBjAIQ1UH9D4GCC9D4ReUJVB4hIO0Kois3LIFq4kZLxKoALEFz0SZYQbzD4kECzA8DBjs/cKSKHl7EEi3MRozeBtKPJLRDC63IIrvkNon3zBoBb+Xqc6+SfM4iW6qOcwmcGh+MQyobF+SEFVb0BwPdIO6gnmCAQMqC3EoAbVfUuKganIHhExnHvHhYpQfdFe2CGU9aFY30XwHUArhWR5zhPBrgP4B7IO3qxMALUeX8bfa1RAnReR4NAFkDOhb2MiOjf5uJ+AP9HsPkBrx2KEKri98iNBJj1sLYXHICeSZ7yKfmV9ft08mTziv1KRCawhFkHlb/Z5dbHg2gAG6rqfiLyC1XtcPMzBMBgEZmTwrwOSQCRQLDAp7VZ2dfLEcpQ3k/rc0lDkwu7uY+879uUuRug+pBBv3YPAThaRMaXpGdmaL6YkEjXl5tlbE5zJU8yURWLZ8uMORVJhNGBFp9GZYYW1GZrc7spGPW2WJb425IZfholahzHzy3ZcCFXQWVyo098SlLY+P4Nl4ixqPv+FLdvnmQisUYnXuWZOLm8S8o5OMr236YR61dmvH8qkRj3OQ8r+pWGI6xH8/qNowTKq+KxlKg2VK+T+OzUzJnReGaq6g08EGdwwr1DWQbtGK5vd9ut9UomK7Omu0b8crKqrurkwWMuEfQzl/BnFXV+4w7jUJ7YNsKvpTvtcLCqvpWQgPSVBvEpm4OboqpahagUWMbTqitV2eFk6JdixYpjHxdVSfiMSVn1SiL0hwM97pI3R7G61hURz7m2J2vhTn18lklni7l1/jBtvNz1Oz722uh530bimyrXdgRLwe7lSw9XQ/vu/814quwNLGH5AeXT3OgAms9YgvMSnm1QlmfbpC2HyvHPfal5a8fBIvKqL5zOIumnUStJe+iGEff51PRT39/+3tyhKKUOEmqNNFk7dMC0489VdR+EIv/ni8gnKQrf8P22QzZy6JwAeBNC3KCic1JkzDvaAQxz1sdCtD+Hp2eLqSDEze2BEMP5JoKb/1aEEJv3Eu5bmPNi4x5GHrMPLR9W8UcRQjnuBHANXce9ut5mhRWRd5n8eD49CncghDS8FFmZN0bIfdibfHG1BD5jVtpPAPwTIab5E3oWWrieSwHYiM/6r1nvGrBHLfb5blV9muNTWkdf53rvhhC6aJbJR0XkU8uP4aPej2lbRGZQ8cghJJt1mOJM2rGDRLIA/iwiNzT4MKobAHzJWaXNW/JqRIfmifk8uvZ6EbmZBoACrdXzqGQc6/Z2K4BTROSjeo3Xwm0o05/ieo5CCJfbgV4Xi1POA1iMCZFvRvHM1R72Ikwa/xGAJ+jhaKP1eRhfn6DBYWllWkeChwVp7KutB/fb5gCmxHkq5fa/JU2LSF5EniQ/P4t7dQxCiOJghHDCLOXVVAAfeFqoyKudZSjfTyzPNo7DIk3ctLDvJNTpTZ0F2mlgo6hVF2p4YErTAt17Fp9fRFaPb0T0J5WslCmxVpzgLCuLR2O8wFmp/sODMe6idv8NHsyxZPS8b0WW+a+mxfoRHR27SZnrluIxsA/Q0/CZo0s7pGlNVf0lj0iO28uqulk9LdHOIj04sqRZLdUxCVZqdYdp3MUa4MZ7/t0nrCjzW91UVa93c3IVx2RlJXczGnd0vkXEd6eaByKiiWPdoVbGn97l3Ga0QTW/+RrkjvjuKFU2083X2dHx1fdFzx2sqtu546Ltmbc5D28jDrnaMSovqSXk5aE9tULz/e5IHnWo6jr12tvd3AtHub52ULlOXX9rLR/9GSRdub7SdSa4tnJaZF+2QPujuQ8Xkb867dTe9wRwiRur9IFxKbXctGq1zda5zYq0/M+9lu9iNDtp2ilsVn5uFEL28kcI8c4C4JcAVgSwgohs7RjPAbTCXe3G2aKq+QTLwYCUeRWEiXOfquoeAJYVkYs4rvURytlZjPSBCCXbTnGPWYjPegXAK6xecApComUb+c2aCImn2zEOsx6WaPuNuZHnxOI6pyLEth7sbn0OwFUAbheR/1IJtKNyCy7xrFzfNSVelcnu71UdH32M6ziAFtm7XOk325+vIiQLjyX9jgLwc1V9AcAWlJ0r2No7/twO4DARmWIJ6w2i6Qytxd9HiOccyLV9IK444doLKMZ7A8Cmqno+Lcwr2L53mEFi+VtnnmZjeALA2+yb9SWHUG3jSRRLLL7hvRTdmVrO3d8QYnOtDy0olrJLK66Y4bDfFNJ2qpvjzdqDZ+QTQLlfI3HyuVA1bbjjS/uyBdof2vC5xWu5g1JM+9qLFpVCFWNNkwV6pDv1qWmBTr8F+puRh2PjtGv5JawVl7h9so3fU86KuSz/bnX3ncsYs32i5x4cxd99Ky0W6MiytLmLFd6DB6nMcUdAr8DrxqjqR44u31PVYZ7n8LrfOauPWfVur2d8sFkjy1gph2s4ev1u0m9rZK3+iRvntX2BnqODjcyK/K47wGcoT9b9zNFxJoEebnYyphT/bXPx/wVW4yg57w3iSydxrNsn8U033sV5YmG5fJt20rJZMs2Kv3cjeHI0xgL7/0eL8+4luTzMHf5m3sY90iSTEvbCfm4N31XVIbWy8i6ILYNQsmYlFCsb9KVmJZpMWx4PYHvGa1mmu9LyfDCA6xFilfriWJut71mgM6TPz/voOMZzDHkUyx95i0CBZYaEcaAW430kgFsA3MxQh8OZhLhV9Pz2FAkYE4qDEGKhzQJ/G0I1icEIVUXWFpG3nTUnLtOWsTg9Ow1ORI4DcDE6lz/bBsBiUXZ/r1pxkiw49rmIzBSRQ0RkVxG5yqoosFJBAZ3rp87rQ/LBrMhmcbJqDGB5xS8D2MLRcSGSjwBwDTpXmEqyTg1AsRayAFhIVYelwbtkFnUROQnASiLyYJJVzg7iEJGPELy0xr+snrmfm1Zas1scXcNZZDP138IqAC7j/F8hIr9gnLcwXClbi73myt3NIqbwVvDhKd8Ln7m/P7WKISn2gqa6tSAcImIHGljpnbSDSzvAxRjWXISaf6e55AYDzq0IZWx+7gi9CZ6brTfbFCdspyEK4egDzVzY/yR43NiNKQ5D+QJ08DMru/hDJmrsj1Bb+UwUa+OasJ2ZojHbgVLLISQiWRKYuYKfBTCCHqkpfK2HcLqeXTPPlCcKJDULpIj8gKeZnUAw3opiHey0KBDijAsFAi+7ZLEE+k5L2cWywBHBff9n0uKtIjLXJY5ZObb5QATlhyAkzT4LYEMCyQEINbMncL2zCIexLAlgWb7PQBXJTnWcC9u30yqEDZlCdyr37QZuz7YDeBQhxMMOLhnN7yzh8D6HJeo5Pl83+CAAT0flInO99NNXAjgCxXCX1pRuBw+g22gceN3JqSaA7ibjXF9Vr3GuRV+CJ20hHfHZ5HmWqVnTjce7Hjd1JbZyXQx/aIZwNEM4urpe5gJd27k0n3HuRelDfMHGsgJdoUOrHYMLCxjK8ecTknpyaQttocV4AK3m3i17MS1Yx1egx3uS5siHaqjqWqr6Z1U92ZL4UrbuUoIO7nDjPapRPLGHY1ssoWRb2TAad/3qqvo6x396qXsYErmRqi6Vxj1f7f5183UvQ5nuUtV1+8AaSwN45P85PPK1NMmkhDVdhGGuqqrHp7GvfRVIr6uqZ6jqGwnxxbkGAWr/24UoM/xqy2Y3Iogy6X/vYi1zPQBpTQDdBNDdYVIWG3dTmkBivYRRBBhnOv5h9DvFVelIC4A2RedgT2MRAD7Uxbq2R1UITilHj32UBmzcD7v99+W+JnhrRMuLETyPcDLni+z+/hRHGuU5rBopg1kqfy3RHGTTQOMeC9RB4RZVXY0x16qqu6QcQLewprKq6n59URFOHYOMEieGquruqvoXVX21jCW4wx2Y0NPyagWX2NdRxlr8PA9xWD3aLBlHzAcxgUl7mBjZBNBNAN2tNSMtPsU+ntOXmVS1hesrANKfOaBp/OKFFFrnvAdBeYDEko7P+HJ8bQlj2qQSPVpcdB9KKLU1/KszaNStDF/aQHSlZzWijFu95qsvKoB15BmHqup4VV0s7XOlqg9xL6/WXNeetRaLheIkChMr7kQotTQYwNoIxw5vzb+XQ4h9KzXp/ixx+18S/pboZZ/5584E8DxCeZqbADwrIrmov3n7nzGY+yHEoM1DiM3qbnxPPI6G033K+tOci+RmZbAmIhwo8WJfnuhqC9eXuDfPeOizVXVLAPsi5CsMRigbpg0+YCKJroBwiMp9CIdufOj7yHKYV6rqJwjxj2N5z/0IcZeZcuNJ0WE5XW03IsTDzwXwXjRffYmWu3tvwQ5mQJkybRb73h+YbJzn0IdptzfnyGKv/6aql7p8kNTNleNjk4it3uiL+zhVADpm7I5JQETmImTijwdwJl1XSwNYH8BaKNaDXAqhPuaACBBXK7Q6EE5re8u9ngTwooh8mGARKVdftI3vg2o0N2lJChjYjbnt73Q7IMV9fBLhNLqn+P+CKnwMeByMUCt3W4KwS9PGvF2i1VywmgCFY95dYzXl72Zpv8sRajv/Kq7v3c/W716EpLmFEU5aWxDBUreVyT4+5ibAqkLRcGA6rfNlFZUmA7jfGTjyzVXsIYBOYhIOTAtB6wyEQuSvOEA7EKF0y0IIGchj+fdCCFn3Awj+CghW4XkEuTO4kPb6FMDUEgWvs9zE1RS4fhfARISM4Z649vPs96QUCPo8giVzUXQuXL+gtjzp6o0U9s3o5FGEkkoLtJbvDnOYoapfAXAGgOdE5I2EsmFps9gkVisgiM6KyGuquiOApex46P5mpXPrl1fVYwBswL8zTYtkszXbfCA6zXzesNMdCNWhFli5VKv2/85IcMbXioakAAAAAElFTkSuQmCC"><div class="sub">Ôn tập Tiếng Trung Ứng Dụng</div><nav id="lessons"></nav></aside>
+<main><div id="tabs"></div><section id="view"></section></main>
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5);
+
+
+function say(t,q){if(!q)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/[~…]/g,''));u.lang='zh-CN';u.rate=.8;speechSynthesis.speak(u)}
+let B=0,L=0,T='home',CUR='',V,F,G,GA,GB,GC,RD,RP,LI,S,EX;const OPEN={0:true},BN=(b,j)=>b%3*4+j+1;
+const BK=[1,2,3,4,5,6].map(n=>'Tiếng Trung Ứng Dụng '+n),DATA={};
+const TB=[['home','Trang chủ'],['vocab','Bảng từ vựng'],['flash','Flashcard'],['vq','Ôn từ vựng'],['gr','Ngữ pháp'],['gq','Ôn ngữ pháp'],['read','Luyện đọc'],['listen','Luyện nghe'],['write','Luyện viết'],['han','Chữ Hán']];
+function nav(){
+ speechSynthesis.cancel();
+ const k=B+'.'+L,d=DATA[k];
+ $('#lessons').innerHTML=BK.map((b,i)=>`<div class="sbk"><button class="sbh${i==B?' cur':''}" onclick="OPEN[${i}]=!OPEN[${i}];nav()"><span>${b}</span><i>${OPEN[i]?'▾':'▸'}</i></button>${OPEN[i]?[0,1,2,3].map(j=>{const x=DATA[i+'.'+j];return `<button class="ls${i==B&&j==L?' on':''}" onclick="B=${i};L=${j};T='home';nav()">Bài ${BN(i,j)}<small>${x?x.tt:'Đang biên soạn'}</small></button>`}).join(''):''}</div>`).join('');
+ $('#tabs').innerHTML=TB.map(t=>`<button class="tb${t[0]==T?' on':''}" onclick="T='${t[0]}';nav()">${t[1]}</button>`).join('');
+ const v=$('#view');
+ if(!d){v.innerHTML=`<div class="ph"><b>Bài ${BN(B,L)}</b> của <b>${BK[B]}</b> đang được biên soạn.</div>`;return}
+ if(CUR!=k){CUR=k;({V,F,G,GA,GB,GC,RD,RP,LI,S,EX}=d);FO=[...V];FI=0;RI=0;QK=0;GI=0;WI=0}
+ ({home:hm,vocab:vc,flash:fc,vq:vz,gr:gm,gq:gv,read:rd,listen:li,write:wr,han:hn})[T]()}
+function hm(){const d=DATA[B+'.'+L];$('#view').innerHTML=`<div class="bn"><div class="bq">${BK[B]}</div><span class="bl">BÀI ${BN(B,L)}</span><h1 class="bh1">${d.tt}</h1><div class="bp">${d.py}</div><div class="bv">${d.vi.replace(/^Bài \d+: /,'')}</div></div><div class="hero gl"><h3>Mục tiêu bài học</h3><ul>${d.goals}</ul></div>`}
+function vc(){$('#view').innerHTML=`<div class="bar"><button class="b" onclick="V.forEach(v=>say(v.h,1))">▶ Nghe tất cả</button><button class="b o" onclick="speechSynthesis.cancel()">■ Dừng</button></div>
+<div class="tw"><table><tr><th>STT<th>Chữ Hán<th>Phiên âm<th>Từ loại<th>Nghĩa<th>Cụm từ thường gặp<th>Nghe</tr>${V.map((v,i)=>`<tr><td>${v.n}<td class="h">${v.h}<td class="py">${v.p}<td>${v.t||'—'}<td>${v.m}<td>${v.e||''}<td><button class="sp" onclick="say(V[${i}].h)">🔊</button></tr>`).join('')}</table></div>`}
+let FO=[],FI=0,FM='big';
+function cd(v){return `<div class="card" onclick="this.classList.toggle('f')"><div class="in"><div class="fr">${v.h}</div><div class="bk"><div class="p">${v.p}</div><div class="m">${v.m}</div><div class="t">${v.t||''}</div></div></div></div>`}
+function fc(){
+ const bar=`<div class="bar"><button class="b o" onclick="FM=FM=='big'?'grid':'big';fc()">${FM=='big'?'Xem tất cả thẻ':'Xem thẻ lớn'}</button><button class="b o" onclick="FO=sh(FO);FI=0;fc()">Xáo trộn</button>${FM=='grid'?'<button class="b" onclick="flAll()">Lật / úp tất cả</button>':''}</div>`;
+ $('#view').innerHTML=bar+(FM=='big'?`<div class="big">${cd(FO[FI])}</div><div class="bar c"><button class="b o" onclick="FI=(FI+FO.length-1)%FO.length;fc()">◀</button><span>${FI+1} / ${FO.length}</span><button class="sp" onclick="say(FO[FI].h)">🔊</button><button class="b o" onclick="FI=(FI+1)%FO.length;fc()">▶</button></div>`:`<div class="grid">${FO.map(cd).join('')}</div>`)}
+function flAll(){const c=[...document.querySelectorAll('.grid .card')],on=c.some(x=>!x.classList.contains('f'));c.forEach(x=>x.classList.toggle('f',on))}
+let QK=0;const KS=['Chọn nghĩa','Nghe và chọn chữ','Điền từ'];
+function vz(){$('#view').innerHTML=`<div class="bar">${KS.map((k,i)=>`<button class="b${i==QK?'':' o'}" onclick="QK=${i};vz()">Dạng ${i+1}: ${k}</button>`).join('')}</div><div id="qz" class="qz"></div>`;qz(mk(QK),vz)}
+function mk(k){
+ if(k==2)return sh(F).slice(0,8).map(s=>{const[q,a,d,vi]=s.split('|'),o=sh([a,...d.split(',')]);return{q:`<span class="cn">${q}</span><div class="hint">${vi}</div>`,o,a:o.indexOf(a),e:q.replace('＿＿',a)}});
+ const P=V.filter(v=>!v.h.includes('~')&&!(k&&'她他了还'.includes(v.h)));
+ return sh(P).slice(0,8).map(v=>{const o=sh([v,...sh(P.filter(x=>x!=v&&(k||x.m!=v.m))).slice(0,3)]);return{q:k?'Nghe và chọn chữ đúng':`<span class="cn">${v.h}</span>`,s:k&&v.h,o:o.map(x=>k?`<span class="cn">${x.h}</span>`:x.m),a:o.indexOf(v),e:`${v.h} (<span class="py">${v.p}</span>): ${v.m}`}})}
+function qz(qs,again){let i=0,s=0;const b=$('#qz');
+ (function go(){
+  if(i>=qs.length){b.innerHTML=`<div class="rs">${s}/${qs.length}</div><p>${s>=qs.length-1?'Rất tốt!':s>=qs.length/2?'Khá tốt, ôn thêm một chút nhé.':'Hãy xem lại bảng từ vựng rồi làm lại.'}</p><button class="b" id="ag">Làm lại</button>`;$('#ag').onclick=again;return}
+  const q=qs[i];
+  b.innerHTML=`<div class="pg">Câu ${i+1}/${qs.length}</div><div class="q">${q.q}</div>${q.s?'<button class="b o" id="pl">🔊 Nghe lại</button>':''}<div class="opts">${q.o.map((o,k)=>`<button class="op" data-k="${k}">${o}</button>`).join('')}</div><div id="fb"></div>`;
+  if(q.s){say(q.s);$('#pl').onclick=()=>say(q.s)}
+  b.querySelectorAll('.op').forEach(x=>x.onclick=()=>{
+   const k=+x.dataset.k,r=k==q.a;
+   b.querySelectorAll('.op').forEach((y,j)=>{y.disabled=true;if(j==q.a)y.classList.add('ok');else if(j==k)y.classList.add('no')});
+   if(r)s++;
+   $('#fb').innerHTML=`<div class="e ${r?'ok':'no'}">${r?'Đúng rồi!':'Chưa đúng.'} ${q.e}</div><button class="b" id="nx">${i+1<qs.length?'Câu tiếp ▶':'Xem kết quả'}</button>`;
+   $('#nx').onclick=()=>{i++;go()}})})()}
+
+function gm(){$('#view').innerHTML=`<div class="gw">${G.map((g,i)=>`<div class="gc"><h3>${i+1}. ${g[0]}</h3><div class="st">${g[1]}</div><p>${g[2]}</p>${g[3].split(';;').map(e=>{const[h,p,v]=e.split('|');return `<div class="ex" onclick="say(this.dataset.t)" data-t="${h}"><b>${h}</b> 🔊<div class="hint"><span class="py">${p}</span><br>${v}</div></div>`}).join('')}<div class="nt">${g[4]}</div></div>`).join('')}</div>`}
+
+
+
+const GK=['Điền từ đúng','Đúng hay sai','Hỏi và đáp'];let GI=0;
+function gv(){$('#view').innerHTML=`<div class="bar">${GK.map((k,i)=>`<button class="b${i==GI?'':' o'}" onclick="GI=${i};gv()">Dạng ${i+1}: ${k}</button>`).join('')}</div><div id="qz" class="qz"></div>`;qz(mg(GI),gv)}
+function mg(k){
+ if(k==0)return sh(GA).map(s=>{const[q,a,d,vi]=s.split('|'),o=sh([a,...d.split(',')]);return{q:`<span class="cn">${q}</span><div class="hint">${vi}</div>`,o,a:o.indexOf(a),e:q.replace('＿＿',a)}});
+ if(k==1)return sh(GB).map(s=>{const[q,a,e]=s.split('|');return{q:`<span class="cn">${q}</span>`,o:['Đúng','Sai'],a:a=='Đúng'?0:1,e}});
+ const Qs=GC.map(x=>x.split('|')[1]);
+ return sh(GC).map(s=>{const[a,q]=s.split('|'),o=sh([q,...sh(Qs.filter(x=>x!=q)).slice(0,3)]);return{q:`<span class="cn">${a}</span><div class="hint">Chọn câu hỏi phù hợp</div>`,o,a:o.indexOf(q),e:`${q} ${a}`}})}
+let RI=0;
+
+function rd(){const d=RD[RI],p=RP[RI];$('#view').innerHTML=`<div class="bar">${RD.map((x,i)=>`<button class="b${i==RI?'':' o'}" onclick="RI=${i};rd()">${x.t}</button>`).join('')}<button class="b o" onclick="document.querySelector('.dl').classList.toggle('np')">Ẩn / hiện pinyin</button></div><div class="dl">${d.L.split('\n').map((l,j)=>{const[s,t]=l.split('：');return `<div class="ln" onclick="say(this.dataset.t)" data-t="${t}"><b>${s}</b>${t}<div class="hint py" style="margin:0">${p[j]}</div></div>`}).join('')}</div><div id="qz" class="qz"></div>`;
+ qz(d.Q.split('\n').map(s=>{const[q,a,x]=s.split('|'),o=sh([a,...x.split(',')]);return{q:`<span class="cn" style="font-size:22px">${q}</span>`,o,a:o.indexOf(a),e:a}}),rd)}
+
+function li(){$('#view').innerHTML=`<div id="qz" class="qz"></div>`;qz(sh(LI).map(s=>{const[t,q,a,x]=s.split('|'),o=sh([a,...x.split(',')]);return{q:`Nghe và trả lời: ${q}`,s:t,o,a:o.indexOf(a),e:t}}),li)}
+
+const WK=['Sắp xếp câu','Dịch Việt sang Trung','Dịch Trung sang Việt','Gõ chữ Hán theo phiên âm'];let WI=0;
+function wr(){$('#view').innerHTML=`<div class="bar">${WK.map((k,i)=>`<button class="b${i==WI?'':' o'}" onclick="WI=${i};wr()">Dạng ${i+1}: ${k}</button>`).join('')}</div><div id="qz" class="qz"></div>`;
+ if(WI==2)return qz(sh(S).slice(0,8).map(s=>{const o=sh([s[2],...sh(S.filter(x=>x!=s)).slice(0,3).map(x=>x[2])]);return{q:`<span class="cn">${s[1]}</span>`,s:s[1],o,a:o.indexOf(s[2]),e:s[3]}}),wr);
+ wb(WI)}
+function wb(k){const b=$('#qz'),it=sh(S).slice(0,6);let i=0,sc=0;
+ (function go(){
+  if(i>=it.length){b.innerHTML=`<div class="rs">${sc}/${it.length}</div><button class="b" id="ag">Làm lại</button>`;$('#ag').onclick=wr;return}
+  const[t,f,vi,py]=it[i],tk=t.split(' '),pool=[...new Set(S.flatMap(x=>x[0].split(' ')))].filter(w=>!tk.includes(w)),bank=k==0?sh(tk):sh([...tk,...sh(pool).slice(0,2)]);
+  let ch=[],done=0;
+  const head=`<div class="pg">Câu ${i+1}/${it.length}</div>`;
+  const fin=r=>{done=1;if(r)sc++;$('#fb').innerHTML=`<div class="e ${r?'ok':'no'}">${r?'Đúng rồi!':'Chưa đúng.'} ${f}<br><span class="py">${py}</span></div><button class="b" id="nx">${i+1<it.length?'Câu tiếp ▶':'Xem kết quả'}</button>`;$('#nx').onclick=()=>{i++;go()}};
+  if(k==3){
+   b.innerHTML=head+`<div class="q"><span class="py">${py}</span><div class="hint">${vi}</div></div><input id="in" class="in" placeholder="Gõ chữ Hán" autocomplete="off"><div class="bar"><button class="b" id="ck">Kiểm tra</button></div><div id="fb"></div>`;
+   $('#ck').onclick=()=>{if(done)return;const n=x=>x.replace(/[\s，。？！,.?!]/g,'');fin(n($('#in').value)==n(f))};return}
+  b.innerHTML=head+`<div class="q">${k==0?'Sắp xếp thành câu đúng:<div class="hint">'+vi+'</div>':'Dịch sang tiếng Trung:<div class="hint" style="font-size:20px">'+vi+'</div>'}</div><div id="an"></div><div id="bk"></div><div class="bar"><button class="b" id="ck">Kiểm tra</button><button class="b o" id="cl">Xóa</button></div><div id="fb"></div>`;
+  const dr=()=>{$('#an').innerHTML=ch.map(j=>`<button class="tk" data-j="${j}">${bank[j]}</button>`).join('')||'<span class="hint">Bấm các từ bên dưới theo thứ tự</span>';
+   $('#bk').innerHTML=bank.map((w,j)=>ch.includes(j)?'':`<button class="tk" data-j="${j}">${w}</button>`).join('');
+   $('#an').querySelectorAll('.tk').forEach(x=>x.onclick=()=>{if(!done){ch=ch.filter(j=>j!=+x.dataset.j);dr()}});
+   $('#bk').querySelectorAll('.tk').forEach(x=>x.onclick=()=>{if(!done){ch.push(+x.dataset.j);dr()}})};
+  dr();$('#cl').onclick=()=>{if(!done){ch=[];dr()}};
+  $('#ck').onclick=()=>{if(!done)fin(ch.map(j=>bank[j]).join('')==tk.join(''))}})()}
+const HD={};`你|亻 nhân đứng (người)|Người 亻 đứng trước mặt mình chính là “bạn”.
+好|女 nữ (phụ nữ)|女 + 子: người mẹ có con là điều tốt đẹp.
+是|日 nhật (mặt trời)|Mặt trời 日 ở trên, chính ngọ 正 ở dưới: đúng là.
+老|耂 lão (người già)|Người già tóc dài, chống gậy.
+师|巾 cân (khăn)|Người thầy dẫn đầu, quàng khăn dẫn dắt học trò.
+吗|口 khẩu (miệng)|Miệng 口 hỏi, 马 (mǎ) gợi âm đọc ma.
+我|戈 qua (giáo)|Tay cầm giáo 戈 tự bảo vệ chính “tôi”.
+不|一 nhất (số một)|Chim bay lên trời không quay xuống: không.
+学|子 tử (con)|Đứa trẻ 子 dưới mái nhà đang học bài.
+生|生 sinh (sống, sinh)|Mầm cây mọc lên từ mặt đất: sinh ra.
+叫|口 khẩu (miệng)|Miệng 口 cất tiếng gọi, kêu.
+新|斤 cân (cái rìu)|Dùng rìu 斤 chặt cây ra gỗ mới.
+也|乙 ất|Hình con rắn: rắn bò theo sau, “cũng” theo sau.
+吧|口 khẩu (miệng)|Miệng 口 nói giọng suy đoán, 巴 (bā) gợi âm ba.
+什|亻 nhân đứng (người)|Người 亻 + mười 十: nhiều thứ, hỏi “cái gì”.
+么|丿 phiệt (nét phẩy)|Chữ nhỏ nhẹ, chỉ đi trong từ 什么.
+名|口 khẩu (miệng)|Trời tối 夕 không thấy mặt, phải mở miệng 口 xưng tên.
+字|子 tử (con)|Đứa trẻ 子 dưới mái nhà 宀 đang học chữ.
+同|冂 quynh (khung)|Mọi người 口 cùng nằm trong một khung 冂: cùng.
+姓|女 nữ (phụ nữ)|女 + 生: ngày xưa họ truyền theo người mẹ sinh ra.
+们|亻 nhân đứng (người)|Người 亻 đứng ở cửa 门: nhiều người.
+的|白 bạch (trắng)|白 + 勺: chữ trợ từ hay gặp nhất, nhớ theo cả khối.
+您|心 tâm (tim)|你 thêm tâm 心: bạn được tôn kính.
+她|女 nữ (phụ nữ)|女 + 也: cô ấy.
+他|亻 nhân đứng (người)|亻 + 也: anh ấy.
+朋|月 nguyệt (trăng)|Hai mảnh trăng 月 sánh đôi như hai người bạn.
+友|又 hựu (bàn tay)|Hai bàn tay nắm lấy nhau: bạn bè.
+屋|尸 thi (thân người, mái nhà)|Mái 尸 che, người đến 至 ở: căn phòng.
+和|口 khẩu (miệng)|Lúa 禾 và miệng 口: cùng ăn chung, hòa và nối.
+都|阝 ấp (thành ấp)|者 + 阝: cả thành đều như nhau: đều.
+大|大 đại (to)|Người dang rộng hai tay: to lớn.
+家|宀 miên (mái nhà)|Dưới mái nhà 宀 có con heo 豕: nhà.
+哪|口 khẩu (miệng)|Miệng 口 hỏi 那: cái nào.
+国|囗 vi (bao quanh)|Ngọc 玉 quý nằm trong biên giới 囗: đất nước.
+人|人 nhân (người)|Hình người đang bước đi.
+呢|口 khẩu (miệng)|Miệng 口 hỏi tiếp “còn bạn thì sao”.
+来|木 mộc (cây)|Cây lúa mạch, mọc về phía mình: đến.
+自|自 tự (mũi, tự mình)|Hình cái mũi, người ta chỉ mũi mình: tự mình.
+认|讠 ngôn (lời nói)|Lời nói 讠 gặp người 人: nhận ra, quen biết.
+识|讠 ngôn (lời nói)|Lời nói 讠 chỉ ra 只 điều mình biết: nhận biết.
+很|彳 xích (bước chân)|Bước chân 彳 đi mãi không dừng: rất.
+高|高 cao (cao)|Hình tòa tháp cao có cổng.
+兴|八 bát (số tám)|Hai tay giơ lên hân hoan: vui mừng.
+初|衤 y (áo)|Áo 衤 và dao 刀: cắt vải là bước đầu để may.
+级|纟 mịch (sợi tơ)|Sợi tơ 纟 nối tiếp từng bậc 及: cấp bậc.
+班|王 ngọc|Dao 刂 chia ngọc 王 thành từng nhóm: lớp.
+女|女 nữ (phụ nữ)|Hình người phụ nữ ngồi quỳ, hai tay vòng trước.
+傅|亻 nhân đứng (người)
+司|口 khẩu (miệng)
+机|木 mộc (cây)
+留|田 điền (ruộng)
+习|乙 ất (nét gập)
+专|一 nhất (số một)
+业|一 nhất (số một)
+对|又 hựu (bàn tay)
+汉|氵 thủy (nước)
+语|讠 ngôn (lời nói)
+有|月 nguyệt (trăng, thịt)
+一|一 nhất (số một)
+个|人 nhân (người)
+儿|儿 nhi (trẻ con)
+两|一 nhất (số một)
+子|子 tử (con)
+在|土 thổ (đất)
+工|工 công (công việc)
+作|亻 nhân đứng (người)
+做|亻 nhân đứng (người)
+医|匚 phương (cái hộp)
+院|阝 phụ (gò đất)
+公|八 bát (số tám)
+谁|讠 ngôn (lời nói)
+这|辶 sước (bước đi)
+父|父 phụ (cha)
+母|母 mẫu (mẹ)
+爷|父 phụ (cha)
+多|夕 tịch (buổi tối)
+年|干 can (khô)
+纪|纟 mịch (sợi tơ)
+了|亅 quyết (nét móc)
+身|身 thân (thân mình)
+体|亻 nhân đứng (người)
+那|阝 ấp (thành ấp)
+姐|女 nữ (phụ nữ)
+妹|女 nữ (phụ nữ)
+可|口 khẩu (miệng)
+爱|爫 trảo (móng vuốt)
+今|人 nhân (người)
+几|几 kỷ (cái ghế nhỏ)
+岁|山 sơn (núi)
+口|口 khẩu (miệng)
+孩|子 tử (con)
+还|辶 sước (bước đi)
+哥|口 khẩu (miệng)`.split('\n').forEach(l=>{const[c,...r]=l.split('|');HD[c]=r.join('|')});
+
+let WL=[];
+function hn(){WL=V.filter((v,i)=>EX[v.h]&&V.findIndex(x=>x.h==v.h)==i);$('#view').innerHTML=`<div class="wg">${WL.map((v,i)=>`<button class="wt" onclick="op(${i})"><span class="wh${v.h.length>2?' s':''}">${v.h}</span><span class="wp">${v.p}</span></button>`).join('')}</div><div id="md"></div>`}
+function op(i){
+ const v=WL[i],cs=[...v.h],ex=EX[v.h];
+ $('#md').innerHTML=`<div class="mo"><div class="mc"><div class="bar"><button class="b o" onclick="speechSynthesis.cancel();$('#md').innerHTML=''">✕ Đóng</button><button class="b o" onclick="op(${(i+WL.length-1)%WL.length})">◀</button><button class="b o" onclick="op(${(i+1)%WL.length})">▶</button></div>
+<div class="mh"><span class="mw">${v.h}</span><div><div class="mp">${v.p} <button class="sp" onclick="say('${v.h}')">🔊</button></div><div>${v.t||''} ${v.m}</div></div></div>
+<div class="inf"><b>Bộ thủ chính:</b> ${cs.map(c=>c+' '+(HD[c]||'').split('|')[0]).join(', ')}</div>
+<h4>Ví dụ</h4><div class="ex" onclick="say(this.dataset.t)" data-t="${ex[0]}"><b>${ex[0]}</b> 🔊<div class="hint"><span class="py">${ex[1]}</span><br>${ex[2]}</div></div>
+<h4>1. Xem thứ tự nét</h4><div class="rw" id="r1"></div><button class="b o" id="a1">Xem lại</button>
+<h4>2. Tô theo nét mờ</h4><div class="rw" id="r2"></div><div class="rs2" id="s2"></div><button class="b o" id="a2">Làm lại</button>
+<h4>3. Tự viết trong ô trắng (có chấm lỗi)</h4><div class="rw" id="r3"></div><div class="rs2" id="s3"></div><button class="b o" id="a3">Làm lại</button></div></div>`;
+ if(!window.HanziWriter){$('#r1').textContent='Cần kết nối mạng để tải thư viện nét chữ.';return}
+ const o={width:190,height:190,padding:14,strokeColor:'#2b2622',outlineColor:'#dccfb9',highlightColor:'#c23320',drawingColor:'#2b2622',strokeAnimationSpeed:1.2};
+ const mkb=(r,t)=>{$(r).innerHTML='';return cs.map(c=>{const d=document.createElement('div');d.className='bx';$(r).append(d);return HanziWriter.create(d,c,{...o,showOutline:t})})};
+ const w1=mkb('#r1',true),play=()=>{let k=0;(function nx(){if(k<w1.length)w1[k++].animateCharacter({onComplete:nx})})()};
+ play();$('#a1').onclick=play;
+ const pq=(r,sr,outline,hint)=>{
+  const ws=mkb(r,outline),res=$(sr),mis=cs.map(()=>[]);let dn=0,tot=0;
+  res.className='rs2';res.textContent='Viết lần lượt từng chữ, đúng thứ tự nét.';
+  ws.forEach((w,k)=>w.quiz({showHintAfterMisses:hint,
+   onMistake:m=>{if(!mis[k].includes(m.strokeNum+1))mis[k].push(m.strokeNum+1);res.className='rs2 no';res.textContent=`Chữ ${cs[k]}: sai ở nét ${m.strokeNum+1} (sai thứ tự, hướng hoặc hình dạng). Hãy viết lại nét này.`},
+   onCorrectStroke:()=>{res.className='rs2 ok';res.textContent='Đúng nét, tiếp tục!'},
+   onComplete:m=>{tot+=m.totalMistakes;if(++dn==cs.length){const d=cs.map((c,j)=>mis[j].length?`${c} (nét ${mis[j].sort((x,y)=>x-y).join(', ')})`:'').filter(Boolean).join('; ');
+    res.className='rs2 '+(tot?'no':'ok');res.textContent=`Hoàn thành! Tổng ${tot} lần sai. `+(tot?'Nét cần luyện lại: '+d+'.':'Xuất sắc, không sai nét nào!')}}}))};
+ const g2=()=>pq('#r2','#s2',true,2),g3=()=>pq('#r3','#s3',false,3);
+ g2();g3();$('#a2').onclick=g2;$('#a3').onclick=g3}
+DATA['0.0']=(()=>{
+const V=`1|你|nǐ|đại.|bạn|
+2|好|hǎo|tính.|tốt, khỏe|你好；好朋友
+3|是|shì|động.|là|李悦是老师。
+4|老师|lǎoshī|danh.|giáo viên|老师好！
+5|吗|ma|trợ.|phải không (từ để hỏi)|马克是老师吗？
+6|我|wǒ|đại.|tôi|我姓李。
+7|不|bù|phó.|không|不是；不叫
+8|学生|xuéshēng|danh.|học sinh|好学生
+9|叫|jiào|động.|tên là, gọi là|我叫马克。
+10|新生|xīnshēng|danh.|học sinh mới|我是新生。
+10|新|xīn|tính.|mới|新老师；新同学
+11|也|yě|phó.|cũng|也是……；我也姓李。
+12|吧|ba|trợ.|giọng điệu suy đoán|你是学生吧？
+13|什么|shénme|đại.|cái gì, gì|姓什么？叫什么？
+14|名字|míngzi|danh.|tên|叫什么名字？
+15|同学|tóngxué|danh.|bạn học|同学们好！
+16|姓|xìng|động./danh.|họ (họ tên)|姓李
+17|你们|nǐmen|đại.|các bạn|你们好！
+17|~们|men||hậu tố chỉ số nhiều|我们；他们；同学们
+18|的|de|trợ.|trợ từ kết cấu|我的老师
+19|您|nín|đại.|ngài, ông, bà, anh...|您好！
+20|她|tā|đại.|cô ấy, bà ấy|她们
+20|他|tā|đại.|anh ấy, ông ấy|他们
+21|朋友|péngyou|danh.|bạn bè, bạn|新朋友；好朋友；中国朋友
+22|同屋|tóngwū|danh.|bạn cùng phòng|马克的同屋
+22|同~|tóng||cùng, đồng|同事；同桌
+23|和|hé|liên.|và|老师和学生
+24|都|dōu|phó.|đều, cả|都是学生；都认识
+25|大家|dàjiā|đại.|mọi người|大家好
+26|哪国人|nǎ guó rén||người nước nào|你是哪国人？
+26|哪|nǎ|đại.|nào, cái nào|
+26|国|guó|danh.|nước, quốc gia|中国；韩国
+26|人|rén|danh.|người|中国人；韩国人
+27|呢|ne|trợ.|trợ từ cuối câu nghi vấn|你呢？你们呢？
+28|来自|láizì|động.|đến từ|来自美国
+28|来|lái|động.|đến|来中国
+29|认识|rènshi|động.|quen biết|认识你
+30|很|hěn|phó.|rất|很好
+31|高兴|gāoxìng|tính.|vui mừng|很高兴
+32|初级|chūjí|tính.|sơ cấp|初级汉语
+33|班|bān|danh.|lớp|初级班；我们班
+34|女|nǚ|tính.|nữ, con gái|女老师；女学生；女人`.split('\n').map(l=>{const[n,h,p,t,m,e]=l.split('|');return{n,h,p,t,m,e}});
+const F=`我＿＿马克。|叫|不,吗,也|Tôi tên là Mark.
+你是老师＿＿？|吗|呢,和,都|Người nói chưa biết bạn có phải giáo viên không.
+你是日本人＿＿？|吧|吗,呢,都|Người nói đã đoán trước bạn là người Nhật.
+我是新生，你＿＿是新生吧？|也|和,的,吗|Tôi là học sinh mới, bạn cũng là học sinh mới nhỉ?
+他们＿＿是我的好朋友。|都|和,吗,呢|Họ đều là bạn tốt của tôi.
+老师＿＿学生都是中国人。|和|也,吧,很|Giáo viên và học sinh đều là người Trung Quốc.
+你是＿＿国人？|哪|什么,都,吗|Bạn là người nước nào?
+认识你，我也＿＿高兴。|很|是,和,吧|Quen bạn, tôi cũng rất vui.
+你叫＿＿名字？|什么|哪,吗,的|Bạn tên là gì?
+我＿＿李，叫李悦。|姓|吗,也,和|Tôi họ Lý, tên Lý Duyệt.
+我来自美国，你＿＿？|呢|吗,吧,都|Tôi đến từ Mỹ, còn bạn?
+李老师，＿＿好！|您|吗,的,都|Chào thầy Lý!
+我＿＿是老师，我是学生。|不|也,都,和|Tôi không phải giáo viên, tôi là học sinh.`.split('\n');
+const G=[
+['你叫什么名字？','叫 + 什么 + 名字？','Hỏi tên một cách thông thường. Không dùng để hỏi người lớn tuổi hoặc cấp trên.','你叫什么名字？|Nǐ jiào shénme míngzi?|Bạn tên là gì?;;我叫马克。|Wǒ jiào Mǎkè.|Tôi tên là Mark.','Với người lớn hoặc cấp trên, hỏi họ bằng 您贵姓？'],
+['你姓什么？ / 您贵姓？','你 + 姓 + 什么？ / 您 + 贵姓？','Hỏi họ. Cả hai đều trả lời bằng 我姓……. 您贵姓 là cách hỏi kính trọng.','你姓什么？|Nǐ xìng shénme?|Bạn họ gì?;;我姓李。|Wǒ xìng Lǐ.|Tôi họ Lý.','Chỉ dùng 贵 khi hỏi họ người khác, không dùng cho họ của mình.'],
+['姓 + 名','Họ + tên','Người Trung Quốc để họ trước, tên sau.','李悦|Lǐ Yuè|Họ 李, tên 悦;;何大华|Hé Dàhuá|Họ 何, tên 大华','Thứ tự họ trước tên giống tiếng Việt.'],
+['不是 a，是 b','不是 + a，是 + b','Phủ định a, khẳng định b.','我不是老师，我是学生。|Wǒ bú shì lǎoshī, wǒ shì xuéshēng.|Tôi không phải giáo viên, tôi là học sinh.','不 đứng trước 是 (thanh 4) đọc thành thanh 2: bú shì.'],
+['吗 / 吧','……吗？ / ……吧？','吗: hỏi điều hoàn toàn chưa biết. 吧: hỏi điều đã có suy đoán trước.','你是老师吗？|Nǐ shì lǎoshī ma?|Bạn là giáo viên phải không? (chưa biết);;你是日本人吧？|Nǐ shì Rìběn rén ba?|Bạn là người Nhật nhỉ? (đã đoán trước)','Câu đã có 哪 hoặc 什么 thì không thêm 吗: không nói 你是哪国人吗？'],
+['也 + V / 也不 + V','也 + V；也不 + V','Biểu thị giống người khác. 也 đứng trước động từ.','你是新生，我也是新生。|Nǐ shì xīnshēng, wǒ yě shì xīnshēng.|Bạn là học sinh mới, tôi cũng vậy.;;你不是老生，我也不是老生。|Nǐ bú shì lǎoshēng, wǒ yě bú shì lǎoshēng.|Bạn không phải học sinh cũ, tôi cũng không.','“Tôi cũng vậy” nói 我也是……, không nói 我也. 也 không đứng cuối câu.'],
+['你是哪国人？','是 + 哪国人？','Hỏi quốc tịch. Trả lời bằng 我是……(国)人 hoặc 我来自……(国).','你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?;;我是美国人。|Wǒ shì Měiguó rén.|Tôi là người Mỹ.;;我来自加拿大。|Wǒ láizì Jiānádà.|Tôi đến từ Canada.','Quốc tịch = tên nước + 人: 越南人, 中国人.'],
+['都','Chủ ngữ + 都 + V','Mọi đối tượng trong phạm vi đều giống nhau ở một điểm.','我们都是同学。|Wǒmen dōu shì tóngxué.|Chúng tôi đều là bạn học.;;他们都是我的好朋友。|Tāmen dōu shì wǒ de hǎo péngyou.|Họ đều là bạn tốt của tôi.','都 đứng trước động từ, sau chủ ngữ số nhiều.'],
+['和','a + 和 + b','Nối hai người hoặc hai sự vật.','马克和金志英是新生。|Mǎkè hé Jīn Zhìyīng shì xīnshēng.|Mark và Kim Chí Anh là học sinh mới.;;杰希和阿里都是我的好朋友。|Jiéxī hé Ālǐ dōu shì wǒ de hǎo péngyou.|Jesse và Ali đều là bạn tốt của tôi.','和 nối hai danh từ; thường đi với 都 đặt sau.'],
+['N₁ + 的 + N₂','N₁ + 的 + N₂','的 nối hai danh từ, thể hiện quan hệ sở hữu.','我的老师|wǒ de lǎoshī|giáo viên của tôi;;马克的同屋|Mǎkè de tóngwū|bạn cùng phòng của Mark','Tiếng Trung đặt người sở hữu trước (我的老师), ngược thứ tự tiếng Việt.']];
+const GA=`他是美国人，我＿＿是美国人。|也|都,和,吗|Anh ấy là người Mỹ, tôi cũng là người Mỹ.
+马克＿＿金志英是新生。|和|也,都,吗|Mark và Kim Chí Anh là học sinh mới.
+他们两个＿＿是新生。|都|和,吗,呢|Hai bạn ấy đều là học sinh mới.
+你好！我叫李悦，你＿＿？|呢|吗,吧,的|Chào bạn! Tôi tên Lý Duyệt, còn bạn?
+我不是老师，＿＿学生。|是|不,也,都|Tôi không phải giáo viên, mà là học sinh.
+您＿＿姓？|贵|什么,哪,叫|Hỏi họ một cách kính trọng.
+他是我＿＿同学。|的|和,也,吧|Anh ấy là bạn học của tôi.`.split('\n');
+const GB=`莉莉也是留学生吗？|Đúng|Đúng: 也 đứng trước động từ 是.
+张天林是老师也。|Sai|Phải nói 张天林也是老师. 也 đứng trước động từ.
+也夏莉不是新生。|Sai|Phải nói 夏莉也不是新生. 也 đứng sau chủ ngữ.
+金志英是学生。马克也。|Sai|Phải nói 马克也是. Không dùng 也 một mình.
+你是哪国人吗？|Sai|哪国人 đã là từ để hỏi nên không thêm 吗.
+我不是老师，是学生。|Đúng|Đúng cấu trúc 不是 a，是 b.
+你是日本人吧？|Đúng|吧 dùng khi đã đoán trước.
+我也。|Sai|“Tôi cũng vậy” phải nói 我也是……`.split('\n');
+const GC=`我姓李。|你姓什么？
+我叫马克。|你叫什么名字？
+我是美国人。|你是哪国人？
+我不是老师，我是学生。|你是老师吗？
+是，我也是新生。|你也是新生吧？
+阿里来自肯尼亚。|阿里是哪国人？`.split('\n');
+const RD=[{t:'Hội thoại 1',L:`马克：你好！
+金志英：你好！
+马克：你是老师吗？
+金志英：我不是老师，我是学生。我叫金志英，是新生。你也是新生吧？你叫什么名字？
+马克：是，我也是新生，我叫马克。
+李悦：同学们好！我姓李，叫李悦，是你们的老师。
+马克、金志英：李老师，您好！`,Q:`金志英是老师吗？|她不是老师，是学生|她是老师,她是留学生,不知道
+李悦姓什么？|李|金,马,悦
+马克是新生吗？|是，他是新生|不是，他是老师,他不是学生,不知道
+李悦是＿＿。|老师|学生,新生,同学
+金志英和马克都是＿＿。|新生|老师,同屋,美国人`},
+{t:'Hội thoại 2',L:`马克：她是我的新朋友，叫莉莉。
+杰希：你好，我叫杰希，是马克的同学。
+阿里：我叫阿里，是马克的同屋。
+马克：杰希和阿里都是我的好朋友。
+莉莉：大家好！我叫莉莉。
+阿里：你是哪国人？
+莉莉：我是美国人，你们呢？
+阿里：我是肯尼亚人。
+杰希：我来自加拿大，认识你很高兴。
+莉莉：认识你们我也很高兴。`,Q:`莉莉是哪国人？|美国人|肯尼亚人,加拿大人,中国人
+阿里是马克的＿＿。|同屋|同学,老师,同桌
+杰希来自哪国？|加拿大|美国,肯尼亚,越南
+杰希是马克的＿＿。|同学|同屋,老师,新生
+莉莉是马克的＿＿。|新朋友|同屋,同学,老师`}];
+const RP=[`Nǐ hǎo!
+Nǐ hǎo!
+Nǐ shì lǎoshī ma?
+Wǒ bú shì lǎoshī, wǒ shì xuéshēng. Wǒ jiào Jīn Zhìyīng, shì xīnshēng. Nǐ yě shì xīnshēng ba? Nǐ jiào shénme míngzi?
+Shì, wǒ yě shì xīnshēng, wǒ jiào Mǎkè.
+Tóngxuémen hǎo! Wǒ xìng Lǐ, jiào Lǐ Yuè, shì nǐmen de lǎoshī.
+Lǐ lǎoshī, nín hǎo!`,`Tā shì wǒ de xīn péngyou, jiào Lìlì.
+Nǐ hǎo, wǒ jiào Jiéxī, shì Mǎkè de tóngxué.
+Wǒ jiào Ālǐ, shì Mǎkè de tóngwū.
+Jiéxī hé Ālǐ dōu shì wǒ de hǎo péngyou.
+Dàjiā hǎo! Wǒ jiào Lìlì.
+Nǐ shì nǎ guó rén?
+Wǒ shì Měiguó rén, nǐmen ne?
+Wǒ shì Kěnníyà rén.
+Wǒ láizì Jiānádà, rènshi nǐ hěn gāoxìng.
+Rènshi nǐmen wǒ yě hěn gāoxìng.`].map(x=>x.split('\n'));
+const LI=`我叫金志英，我不是老师，我是学生。|Kim Chí Anh là ai?|Học sinh|Giáo viên,Bạn cùng phòng,Người Mỹ
+我姓李，叫李悦，是你们的老师。|Người nói tên gì và làm nghề gì?|Lý Duyệt, giáo viên|Lý Duyệt, học sinh,Kim Chí Anh, giáo viên,Mark, giáo viên
+你是哪国人？我是肯尼亚人。|Người trả lời là người nước nào?|Kenya|Mỹ,Canada,Việt Nam
+我来自加拿大，认识你很高兴。|Người nói đến từ đâu?|Canada|Mỹ,Kenya,Trung Quốc
+杰希和阿里都是我的好朋友。|Câu này nói gì?|Jesse và Ali đều là bạn tốt của tôi|Jesse và Ali là bạn cùng phòng,Jesse và Ali đều là giáo viên,Jesse là bạn học còn Ali là bạn cùng phòng
+阿里是新生吗？|Câu hỏi này hỏi gì?|Ali có phải học sinh mới không|Ali là người nước nào,Ali tên là gì,Ali có phải giáo viên không
+你是日本人吧？|Người nói nghĩ gì?|Đã đoán bạn là người Nhật|Hoàn toàn không biết bạn là người nước nào,Chắc chắn bạn không phải người Nhật,Đang hỏi tên bạn
+马克不是老师，他是学生，也是我的同屋。|Mark là ai?|Học sinh, bạn cùng phòng của người nói|Giáo viên,Giáo viên và bạn cùng phòng,Người Mỹ, giáo viên`.split('\n');
+const S=`你 叫 什么 名字|你叫什么名字？|Bạn tên là gì?|Nǐ jiào shénme míngzi?
+我 姓 李 叫 李悦|我姓李，叫李悦。|Tôi họ Lý, tên Lý Duyệt.|Wǒ xìng Lǐ, jiào Lǐ Yuè.
+我 不 是 老师 是 学生|我不是老师，是学生。|Tôi không phải giáo viên, tôi là học sinh.|Wǒ bú shì lǎoshī, shì xuéshēng.
+你 是 哪 国 人|你是哪国人？|Bạn là người nước nào?|Nǐ shì nǎ guó rén?
+我 是 美国 人|我是美国人。|Tôi là người Mỹ.|Wǒ shì Měiguó rén.
+他 也 是 新生|他也是新生。|Anh ấy cũng là học sinh mới.|Tā yě shì xīnshēng.
+我们 都 是 同学|我们都是同学。|Chúng tôi đều là bạn học.|Wǒmen dōu shì tóngxué.
+马克 和 阿里 都 是 我 的 好 朋友|马克和阿里都是我的好朋友。|Mark và Ali đều là bạn tốt của tôi.|Mǎkè hé Ālǐ dōu shì wǒ de hǎo péngyou.
+你 是 老师 吗|你是老师吗？|Bạn là giáo viên phải không?|Nǐ shì lǎoshī ma?
+我 来自 加拿大 认识 你 很 高兴|我来自加拿大，认识你很高兴。|Tôi đến từ Canada, rất vui được quen bạn.|Wǒ láizì Jiānádà, rènshi nǐ hěn gāoxìng.`.split('\n').map(l=>l.split('|'));
+const EX={};`你|你好！|Nǐ hǎo!|Chào bạn!
+好|她是我的好朋友。|Tā shì wǒ de hǎo péngyou.|Cô ấy là bạn tốt của tôi.
+是|李悦是老师。|Lǐ Yuè shì lǎoshī.|Lý Duyệt là giáo viên.
+老师|老师好！|Lǎoshī hǎo!|Chào thầy/cô!
+吗|马克是老师吗？|Mǎkè shì lǎoshī ma?|Mark là giáo viên phải không?
+我|我姓李。|Wǒ xìng Lǐ.|Tôi họ Lý.
+不|我不是老师。|Wǒ bú shì lǎoshī.|Tôi không phải giáo viên.
+学生|我是学生。|Wǒ shì xuéshēng.|Tôi là học sinh.
+叫|我叫马克。|Wǒ jiào Mǎkè.|Tôi tên là Mark.
+新生|我是新生。|Wǒ shì xīnshēng.|Tôi là học sinh mới.
+新|她是新同学。|Tā shì xīn tóngxué.|Cô ấy là bạn học mới.
+也|我也是新生。|Wǒ yě shì xīnshēng.|Tôi cũng là học sinh mới.
+吧|你是学生吧？|Nǐ shì xuéshēng ba?|Bạn là học sinh nhỉ?
+什么|你叫什么名字？|Nǐ jiào shénme míngzi?|Bạn tên là gì?
+名字|他的名字叫马克。|Tā de míngzi jiào Mǎkè.|Tên anh ấy là Mark.
+同学|马克是我的同学。|Mǎkè shì wǒ de tóngxué.|Mark là bạn học của tôi.
+姓|你姓什么？|Nǐ xìng shénme?|Bạn họ gì?
+你们|你们好！|Nǐmen hǎo!|Chào các bạn!
+的|她是我的老师。|Tā shì wǒ de lǎoshī.|Cô ấy là giáo viên của tôi.
+您|李老师，您好！|Lǐ lǎoshī, nín hǎo!|Chào thầy Lý!
+她|她是我的朋友。|Tā shì wǒ de péngyou.|Cô ấy là bạn của tôi.
+他|他是美国人。|Tā shì Měiguó rén.|Anh ấy là người Mỹ.
+朋友|杰希是我的好朋友。|Jiéxī shì wǒ de hǎo péngyou.|Jesse là bạn tốt của tôi.
+同屋|阿里是马克的同屋。|Ālǐ shì Mǎkè de tóngwū.|Ali là bạn cùng phòng của Mark.
+和|马克和阿里是同学。|Mǎkè hé Ālǐ shì tóngxué.|Mark và Ali là bạn học.
+都|我们都是学生。|Wǒmen dōu shì xuéshēng.|Chúng tôi đều là học sinh.
+大家|大家好！|Dàjiā hǎo!|Chào mọi người!
+哪国人|你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?
+呢|我是美国人，你呢？|Wǒ shì Měiguó rén, nǐ ne?|Tôi là người Mỹ, còn bạn?
+来自|他来自中国。|Tā láizì Zhōngguó.|Anh ấy đến từ Trung Quốc.
+认识|认识你很高兴。|Rènshi nǐ hěn gāoxìng.|Rất vui được quen bạn.
+很|她很好。|Tā hěn hǎo.|Cô ấy rất tốt.
+高兴|我很高兴。|Wǒ hěn gāoxìng.|Tôi rất vui.
+初级|我是初级班的学生。|Wǒ shì chūjí bān de xuéshēng.|Tôi là học sinh lớp sơ cấp.
+班|我们班都是新生。|Wǒmen bān dōu shì xīnshēng.|Lớp chúng tôi đều là học sinh mới.
+女|她是女老师。|Tā shì nǚ lǎoshī.|Cô ấy là giáo viên nữ.`.split('\n').forEach(l=>{const[k,...r]=l.split('|');EX[k]=r});
+return{zh:'他叫什么名字',py:'Tā jiào shénme míngzi',tt:'他叫什么名字',ttl:`<ruby>第<rt>Dì</rt></ruby><ruby>1<rt>&nbsp;</rt></ruby><ruby>课<rt>kè</rt></ruby> <ruby>他<rt>Tā</rt></ruby><ruby>叫<rt>jiào</rt></ruby><ruby>什<rt>shén</rt></ruby><ruby>么<rt>me</rt></ruby><ruby>名<rt>míng</rt></ruby><ruby>字<rt>zi</rt></ruby>`,vi:'Bài 1: Anh ấy tên là gì?',goals:`
+<li>Chào hỏi và nói xã giao khi gặp lần đầu: 你好、您好、认识你很高兴。</li>
+<li>Tự giới thiệu và giới thiệu người khác về tên, vai trò, quốc tịch: 我姓……、我叫……、我是……人、我来自……。</li>
+<li>Hỏi tên, họ, quốc tịch, vai trò: 你叫什么名字？您贵姓？你是哪国人？</li>
+<li>Phủ định “a” và khẳng định “b”: 不是 a，是 b.</li>
+<li>Dùng 吗 và 吧 để hỏi; dùng 也、都、和 để nói điểm giống nhau và nối hai đối tượng.</li>`,V,F,G,GA,GB,GC,RD,RP,LI,S,EX}})();
+DATA['0.1']=(()=>{
+const V=`1|师傅|shīfu|danh.|bác tài (xưng hô kính trọng với người lao động nghề)|李师傅
+2|司机|sījī|danh.|tài xế|司机师傅
+3|留学生|liúxuéshēng|danh.|du học sinh|韩国留学生
+4|学|xué|động.|học|学汉语
+4|学习|xuéxí|động.|học tập|学习汉语
+5|专业|zhuānyè|danh.|chuyên ngành|学什么专业
+6|对|duì|tính.|đúng|很对；不对
+7|汉语|Hànyǔ|danh.|Tiếng Trung|汉语老师
+8|有|yǒu|động.|có|有课
+9|一|yī|số.|một|
+10|个|gè|lượng.|lượng từ dùng trước danh từ không có lượng từ chuyên biệt|一个朋友
+11|女儿|nǚ’ér|danh.|con gái|一个女儿；我的女儿
+12|两|liǎng|số.|hai (khi đi với lượng từ)|两个人
+13|儿子|érzi|danh.|con trai|他的儿子
+14|在|zài|giới.|ở, tại|在中国学习
+15|工作|gōngzuò|động.|làm việc|不工作
+15|工作|gōngzuò|danh.|công việc|有工作；什么工作
+16|做|zuò|động.|làm|做什么
+17|医院|yīyuàn|danh.|bệnh viện|在医院工作
+18|医生|yīshēng|danh.|bác sĩ|两个医生；他是医生
+19|哪儿|nǎr|đại.|ở đâu|在哪儿
+20|公司|gōngsī|danh.|công ty|在公司工作；我们的公司
+21|谁|shéi|đại.|ai|他是谁？
+22|家人|jiārén|danh.|người nhà|我的家人
+22|家|jiā|danh.|gia đình, nhà|我家；他家；谁家
+23|这|zhè|đại.|đây|这是什么？
+24|父母|fùmǔ|danh.|ba mẹ|她的父母
+25|爷爷|yéye|danh.|ông nội|我爷爷；平田的爷爷
+26|多大|duō dà||bao nhiêu tuổi|多大年纪；多大了
+27|年纪|niánjì|danh.|tuổi tác|年纪很大
+28|了|le|trợ.|trợ từ ngữ khí|七岁了
+29|身体|shēntǐ|danh.|cơ thể|身体很好
+30|那|nà|đại.|đó|那是我的爷爷。
+31|姐姐|jiějie|danh.|chị gái|一个姐姐；我姐姐
+32|妹妹|mèimei|danh.|em gái|两个妹妹；她的妹妹
+33|可爱|kě’ài|tính.|dễ thương|很可爱
+34|今年|jīnnián|danh.|năm nay|今年七岁了。
+34|年|nián|danh.|năm|三年
+35|几|jǐ|đại.|mấy|几岁；几个同学
+36|岁|suì|số.|tuổi|二十岁
+37|口|kǒu|lượng.|lượng từ (dùng cho số người trong gia đình)|三口人
+38|孩子|háizi|danh.|con cái|有孩子；七个孩子
+39|还|hái|phó.|vẫn, còn|还有
+40|哥哥|gēge|danh.|anh trai|三个哥哥；我哥哥`.split('\n').map(l=>{const[n,h,p,t,m,e]=l.split('|');return{n,h,p,t,m,e}});
+const F=`我家＿＿四口人。|有|在,做,多大|Nhà tôi có bốn người.
+你家有几＿＿人？|口|岁,们,的|Hỏi số người trong gia đình dùng 口.
+我哥哥在公司＿＿。|工作|有,学,谁|Anh trai tôi làm việc ở công ty.
+你爸爸＿＿什么工作？|做|在,是,学|Ba bạn làm nghề gì?
+你妹妹今年＿＿岁了？|几|多,谁,哪儿|Hỏi tuổi trẻ em dùng 几岁.
+你爷爷今年＿＿大年纪了？|多|几,谁,哪儿|Hỏi tuổi người lớn tuổi dùng 多大年纪.
+他是＿＿？|谁|哪儿,几,在|Hỏi người đó là ai.
+你在＿＿工作？|哪儿|谁,几,多大|Bạn làm việc ở đâu?
+我有两＿＿孩子。|个|口,岁,的|Tôi có hai đứa con.
+我有一个姐姐，＿＿有一个哥哥。|还|都,和,吗|Tôi có một chị gái, còn có một anh trai.
+他们都＿＿我的家人。|是|在,做,学|Họ đều là người nhà của tôi.
+我＿＿天南大学学习汉语。|在|有,做,对|Tôi học tiếng Trung ở Đại học Thiên Nam.`.split('\n');
+const G=[
+['你做什么工作？','做 + 什么 + 工作？','Hỏi nghề nghiệp cụ thể của một người. Trả lời bằng 是 + nghề nghiệp.','你做什么工作？|Nǐ zuò shénme gōngzuò?|Bạn làm nghề gì?;;我是医生。|Wǒ shì yīshēng.|Tôi là bác sĩ.;;他是司机。|Tā shì sījī.|Ông ấy là tài xế.','Người Việt hay nói “你工作什么” theo trật tự “làm gì”, nhưng phải nói 你做什么工作. Chú ý phân biệt 做 (zuò) với 作 trong 工作 (gōngzuò).'],
+['你在哪儿工作？','在 + 哪儿 + 工作？','Hỏi nơi làm việc. 在 + nơi chốn phải đặt trước động từ: 在 + N + V.','你在哪儿工作？|Nǐ zài nǎr gōngzuò?|Bạn làm việc ở đâu?;;我在天南大学工作，是汉语老师。|Wǒ zài Tiānnán Dàxué gōngzuò, shì Hànyǔ lǎoshī.|Tôi làm việc ở Đại học Thiên Nam, là giáo viên tiếng Trung.;;她在医院工作。|Tā zài yīyuàn gōngzuò.|Cô ấy làm việc ở bệnh viện.','Không nói 我工作在医院. Nơi làm việc đứng trước 工作: 我在医院工作.'],
+['你学什么专业？','[人] + 学 + 什么 (+ 专业)？ / [人] + 的 + 专业 + 是 + 什么？','Hỏi chuyên ngành. Trả lời bằng 学 + chuyên ngành hoặc 我的专业是……','你学什么专业？|Nǐ xué shénme zhuānyè?|Bạn học chuyên ngành gì?;;我学汉语。|Wǒ xué Hànyǔ.|Tôi học tiếng Trung.;;你的专业是什么？|Nǐ de zhuānyè shì shénme?|Chuyên ngành của bạn là gì?;;我的专业是医学。|Wǒ de zhuānyè shì yīxué.|Chuyên ngành của tôi là y học.','什么 đã là từ để hỏi nên không thêm 吗. Không nói 我学是汉语: 学 đứng thẳng trước chuyên ngành.'],
+['Số đếm từ 0 đến 99','零 一 二 三 四 五 六 七 八 九 十；11–99: hàng chục + 十 + hàng đơn vị','Từ 11 đến 99: nói hàng chục trước, hàng đơn vị sau. Từ 11 đến 19 chỉ cần 十 + số.','十一|shíyī|11;;二十|èrshí|20;;二十五|èrshíwǔ|25;;四十五|sìshíwǔ|45;;六十八|liùshíbā|68;;九十九|jiǔshíjiǔ|99','Không nói 一十五 cho 15, mà nói 十五. Chú ý phân biệt 四 (sì) với 十 (shí), và 七 (qī) với 十 (shí) khi đọc.'],
+['数 + 量 + N','số từ + lượng từ + danh từ','Số từ không đứng thẳng trước danh từ, phải có lượng từ. 个 là lượng từ thông dụng, 口 dùng cho số người trong gia đình. Số 2 đứng trước lượng từ đổi thành 两.','一个女儿|yí gè nǚ’ér|một cô con gái;;两个儿子|liǎng gè érzi|hai con trai;;三个人|sān gè rén|ba người;;四个朋友|sì gè péngyou|bốn người bạn','Không nói 二个人, phải nói 两个人. Trong số 12, 20, 22… vẫn dùng 二: 二十个人. Tiếng Việt nói “hai người”, tiếng Trung bắt buộc có lượng từ.'],
+['你今年多大？','(今年) + 数 + 岁 ； 你 + (今年) + 多大 (了)？','Nói tuổi: (今年) + số + 岁. Hỏi tuổi có 3 cách tùy đối tượng: ngang tuổi 多大, người lớn tuổi hoặc bề trên 多大年纪, trẻ em 几岁. Câu hỏi có 了 thì trả lời có 了; câu hỏi không có 了 thì trả lời không có 了.','我今年二十岁。|Wǒ jīnnián èrshí suì.|Năm nay tôi hai mươi tuổi.;;你今年多大？|Nǐ jīnnián duō dà?|Năm nay bạn bao nhiêu tuổi? (ngang tuổi);;您多大年纪了？|Nín duō dà niánjì le?|Cụ bao nhiêu tuổi rồi? (người lớn tuổi);;你几岁了？|Nǐ jǐ suì le?|Cháu mấy tuổi rồi? (trẻ em);;他今年三十五岁了。|Tā jīnnián sānshíwǔ suì le.|Anh ấy năm nay ba mươi lăm tuổi rồi.','Hỏi người lớn tuổi không dùng 几岁. Vì phép lịch sự, thường không hỏi tuổi phụ nữ.'],
+['N₁ + 有 + 数量 + N₂','N₁ + 有 + 数量 + N₂ ； N + 家 + 有 + 数 + 口人','Biểu thị sở hữu hoặc số lượng người, vật. Nói số người trong gia đình dùng 家 + 有 + số + 口人.','张老师有一个女儿。|Zhāng lǎoshī yǒu yí gè nǚ’ér.|Thầy Trương có một cô con gái.;;我有两个姐姐、三个妹妹。|Wǒ yǒu liǎng gè jiějie, sān gè mèimei.|Tôi có hai chị gái và ba em gái.;;我家有两口人。|Wǒ jiā yǒu liǎng kǒu rén.|Nhà tôi có hai người.;;我还有一个哥哥。|Wǒ hái yǒu yí gè gēge.|Tôi còn có một anh trai.','Không dùng 不 trước 有 (không nói 不有). 还 đứng trước động từ, nghĩa là “còn, vẫn”. Trước 口 phải dùng 两: 两口人, không nói 二口人.'],
+['你有几个朋友？','有 + 几 / 多少 + 个 + N？ ； N + 家 + 有 + 几口人？','Hỏi số lượng người, vật hoặc số người trong gia đình. 几 thường hỏi số nhỏ (dưới 10), 多少 dùng cho số lớn hơn.','你有几个朋友？|Nǐ yǒu jǐ gè péngyou?|Bạn có mấy người bạn?;;您家有几口人？|Nín jiā yǒu jǐ kǒu rén?|Nhà ông/bà có mấy người?;;你们班有多少个学生？|Nǐmen bān yǒu duōshao gè xuésheng?|Lớp các bạn có bao nhiêu học sinh?','Sau 几 phải có lượng từ: 几个, 几口. Không nói 你有几朋友. Câu đã có 几 thì không thêm 吗.'],
+['他是谁？ / 这是……，那是……','[人] + 是 + 谁？ ； 这 / 那 + 是 + N','Dùng 谁 hỏi thân phận của người mình hoàn toàn chưa biết. 这 chỉ người, vật ở gần; 那 chỉ người, vật ở xa hơn.','她是谁？|Tā shì shéi?|Cô ấy là ai?;;她是我的老师。|Tā shì wǒ de lǎoshī.|Cô ấy là giáo viên của tôi.;;这是你的父母和爷爷吗？|Zhè shì nǐ de fùmǔ hé yéye ma?|Đây là ba mẹ và ông của bạn phải không?;;那是我的爷爷。|Nà shì wǒ de yéye.|Đó là ông nội tôi.','谁 đã là từ để hỏi nên không thêm 吗 (giống 什么, 哪 ở Bài 1): không nói 她是谁吗.'],
+['Các thành viên trong gia đình','爸爸 妈妈 爷爷 奶奶 哥哥 姐姐 弟弟 妹妹 + 口','Các từ xưng hô nằm trong tranh gia đình của bài. Số người trong gia đình dùng lượng từ 口.','你家有几口人？|Nǐ jiā yǒu jǐ kǒu rén?|Nhà bạn có mấy người?;;我家有九口人，爷爷、奶奶、爸爸、妈妈、哥哥、姐姐、弟弟、妹妹和我。|Wǒ jiā yǒu jiǔ kǒu rén, yéye, nǎinai, bàba, māma, gēge, jiějie, dìdi, mèimei hé wǒ.|Nhà tôi có chín người: ông, bà, ba, mẹ, anh trai, chị gái, em trai, em gái và tôi.','Tiếng Trung phân biệt anh/chị (哥哥, 姐姐) và em (弟弟, 妹妹). 爷爷 là ông nội, 奶奶 là bà nội. 口 chỉ dùng cho số người trong gia đình, với người khác dùng 个: 三个同学.']];
+const GA=`我有＿＿个姐姐和三个妹妹。|两|二,多,哪|Số 2 đứng trước lượng từ phải dùng 两.
+您家有＿＿口人？|几|谁,什么,哪|Hỏi số người trong gia đình.
+你＿＿什么专业？|学|做,在,有|Hỏi chuyên ngành.
+我＿＿医院工作。|在|有,做,学|Nơi làm việc đứng trước 工作.
+您今年多大＿＿了？|年纪|岁,孩子,专业|Hỏi tuổi người lớn tuổi.
+你家＿＿几口人？|有|在,做,学|Hỏi số người dùng 有.
+他们都是我的＿＿。|家人|家,谁,工作|Họ đều là người nhà của tôi.
+她是我＿＿新朋友。|的|有,几,谁|Chỉ quan hệ sở hữu bằng 的.`.split('\n');
+const GB=`你做什么工作？|Đúng|Đúng: 做 + 什么 + 工作 dùng hỏi nghề nghiệp cụ thể.
+我工作在医院。|Sai|Phải nói 我在医院工作. 在 + nơi chốn đặt trước động từ.
+我有二个哥哥。|Sai|Phải nói 两个哥哥. Số 2 trước lượng từ đổi thành 两.
+你家有几口人？|Đúng|Đúng: hỏi số người trong gia đình dùng 几口人.
+他是谁吗？|Sai|谁 đã là từ để hỏi nên bỏ 吗: 他是谁？
+你有几朋友？|Sai|Thiếu lượng từ sau 几: 你有几个朋友？
+你爷爷今年多大年纪了？|Đúng|Đúng: hỏi tuổi người lớn tuổi dùng 多大年纪.
+您今年几岁了？（hỏi một cụ già）|Sai|Hỏi người lớn tuổi nên dùng 您多大年纪了, 几岁 chỉ dùng hỏi trẻ em.
+我在天南大学学习汉语。|Đúng|Đúng: 在 + nơi chốn + động từ.
+我家有四个口人。|Sai|口 đã là lượng từ nên không thêm 个: 四口人.`.split('\n');
+const GC=`我是医生。|你做什么工作？
+我在公司工作。|你在哪儿工作？
+我学汉语。|你学什么专业？
+我家有四口人。|你家有几口人？
+我今年二十岁。|你今年多大？
+他是我的爷爷。|他是谁？
+我有两个姐姐。|你有几个姐姐？`.split('\n');
+const RD=[{t:'Hội thoại 1',L:`金志英：师傅好！天南大学！
+司机：好的。你是留学生吧？学什么专业？
+金志英：对，我是韩国人，在天南大学学习汉语。
+司机：韩国？我有一个女儿、两个儿子，他们都在韩国工作。
+金志英：是吗？他们做什么工作？
+司机：女儿在医院工作，是医生。
+金志英：儿子呢？在哪儿工作？
+司机：两个儿子都在公司工作。`,Q:`金志英是哪国人？|韩国人|中国人,美国人,越南人
+金志英在哪儿学习汉语？|天南大学|医院,公司,韩国
+司机有几个孩子？|三个|两个,一个,四个
+司机的女儿做什么工作？|医生|司机,老师,学生
+司机的儿子在＿＿工作。|公司|医院,天南大学,中国`},
+{t:'Hội thoại 2',L:`阿里：他们都是谁？
+平田：他们都是我的家人。
+阿里：这是你的父母和爷爷吗？你爷爷多大年纪了？
+平田：八十二了。
+阿里：八十二？身体很好啊！那是你的姐姐和妹妹吧？妹妹很可爱，今年几岁了？
+平田：今年七岁了。
+阿里：我也有姐姐和妹妹。我有两个姐姐、三个妹妹。
+平田：你家有几口人？八口人？
+阿里：九口人！我父母有七个孩子，我还有一个哥哥。
+平田：你哥哥多大了？也是学生吗？
+阿里：我哥哥今年三十五了，在公司工作。`,Q:`平田的爷爷多大年纪了？|八十二岁|七十二岁,八十岁,二十八岁
+平田的妹妹今年几岁？|七岁|六岁,八岁,十七岁
+阿里有几个姐姐？|两个|三个,一个,七个
+阿里的家有几口人？|九口人|八口人,七口人,十口人
+阿里的哥哥今年多大了？|三十五岁|三十岁,五十三岁,二十五岁
+阿里的哥哥在哪儿工作？|公司|医院,大学,他不工作`}];
+const RP=[`Shīfu hǎo! Tiānnán Dàxué!
+Hǎo de. Nǐ shì liúxuéshēng ba? Xué shénme zhuānyè?
+Duì, wǒ shì Hánguórén, zài Tiānnán Dàxué xuéxí Hànyǔ.
+Hánguó? Wǒ yǒu yí gè nǚ’ér, liǎng gè érzi, tāmen dōu zài Hánguó gōngzuò.
+Shì ma? Tāmen zuò shénme gōngzuò?
+Nǚ’ér zài yīyuàn gōngzuò, shì yīshēng.
+Érzi ne? Zài nǎr gōngzuò?
+Liǎng gè érzi dōu zài gōngsī gōngzuò.`,`Tāmen dōu shì shéi?
+Tāmen dōu shì wǒ de jiārén.
+Zhè shì nǐ de fùmǔ hé yéye ma? Nǐ yéye duō dà niánjì le?
+Bāshíèr le.
+Bāshíèr? Shēntǐ hěn hǎo a! Nà shì nǐ de jiějie hé mèimei ba? Mèimei hěn kě’ài, jīnnián jǐ suì le?
+Jīnnián qī suì le.
+Wǒ yě yǒu jiějie hé mèimei. Wǒ yǒu liǎng gè jiějie, sān gè mèimei.
+Nǐ jiā yǒu jǐ kǒu rén? Bā kǒu rén?
+Jiǔ kǒu rén! Wǒ fùmǔ yǒu qī gè háizi, wǒ hái yǒu yí gè gēge.
+Nǐ gēge duō dà le? Yě shì xuésheng ma?
+Wǒ gēge jīnnián sānshíwǔ le, zài gōngsī gōngzuò.`].map(x=>x.split('\n'));
+const LI=`我家有四口人，爸爸、妈妈、哥哥和我。|Nhà người nói có mấy người?|Bốn người|Ba người,Năm người,Hai người
+我在医院工作，我是医生。|Người nói làm nghề gì?|Bác sĩ|Tài xế,Giáo viên,Du học sinh
+他今年三十五岁了，在公司工作。|Người này bao nhiêu tuổi?|35 tuổi|53 tuổi,25 tuổi,30 tuổi
+我的专业是汉语，我在天南大学学习。|Người nói học chuyên ngành gì?|Tiếng Trung|Y học,Kinh tế,Lịch sử
+你爷爷多大年纪了？八十二了。|Ông nội bao nhiêu tuổi?|82 tuổi|28 tuổi,72 tuổi,80 tuổi
+我有两个姐姐、三个妹妹。|Người nói có mấy chị gái và mấy em gái?|2 chị gái và 3 em gái|3 chị gái và 2 em gái,2 chị gái và 2 em gái,1 chị gái và 3 em gái
+她在哪儿工作？她在公司工作。|Cô ấy làm việc ở đâu?|Công ty|Bệnh viện,Đại học,Ở nhà
+我爸爸是司机，我妈妈是医生。|Mẹ của người nói làm nghề gì?|Bác sĩ|Tài xế,Giáo viên,Học sinh
+平田的妹妹今年七岁了，很可爱。|Em gái của Hirata (平田) mấy tuổi?|7 tuổi|17 tuổi,70 tuổi,6 tuổi`.split('\n');
+const S=`你 做 什么 工作|你做什么工作？|Bạn làm nghề gì?|Nǐ zuò shénme gōngzuò?
+我 在 医院 工作|我在医院工作。|Tôi làm việc ở bệnh viện.|Wǒ zài yīyuàn gōngzuò.
+你 学 什么 专业|你学什么专业？|Bạn học chuyên ngành gì?|Nǐ xué shénme zhuānyè?
+我 的 专业 是 汉语|我的专业是汉语。|Chuyên ngành của tôi là tiếng Trung.|Wǒ de zhuānyè shì Hànyǔ.
+你 家 有 几 口 人|你家有几口人？|Nhà bạn có mấy người?|Nǐ jiā yǒu jǐ kǒu rén?
+我 有 两 个 姐姐|我有两个姐姐。|Tôi có hai chị gái.|Wǒ yǒu liǎng gè jiějie.
+他 今年 三十五 岁 了|他今年三十五岁了。|Anh ấy năm nay ba mươi lăm tuổi rồi.|Tā jīnnián sānshíwǔ suì le.
+你 爷爷 多 大 年纪 了|你爷爷多大年纪了？|Ông nội bạn bao nhiêu tuổi rồi?|Nǐ yéye duō dà niánjì le?
+她 是 谁|她是谁？|Cô ấy là ai?|Tā shì shéi?
+我 还 有 一 个 哥哥|我还有一个哥哥。|Tôi còn có một anh trai.|Wǒ hái yǒu yí gè gēge.`.split('\n').map(l=>l.split('|'));
+const EX={};`师傅|李师傅是司机。|Lǐ shīfu shì sījī.|Bác Lý là tài xế.
+司机|他是司机。|Tā shì sījī.|Ông ấy là tài xế.
+留学生|我是留学生。|Wǒ shì liúxuéshēng.|Tôi là du học sinh.
+学|我学汉语。|Wǒ xué Hànyǔ.|Tôi học tiếng Trung.
+学习|他在中国学习汉语。|Tā zài Zhōngguó xuéxí Hànyǔ.|Anh ấy học tiếng Trung ở Trung Quốc.
+专业|你学什么专业？|Nǐ xué shénme zhuānyè?|Bạn học chuyên ngành gì?
+对|对，我是留学生。|Duì, wǒ shì liúxuéshēng.|Đúng, tôi là du học sinh.
+汉语|李老师是汉语老师。|Lǐ lǎoshī shì Hànyǔ lǎoshī.|Cô Lý là giáo viên tiếng Trung.
+有|我有一个朋友。|Wǒ yǒu yí gè péngyou.|Tôi có một người bạn.
+一|我有一个姐姐。|Wǒ yǒu yí gè jiějie.|Tôi có một chị gái.
+个|他有三个朋友。|Tā yǒu sān gè péngyou.|Anh ấy có ba người bạn.
+女儿|张老师有一个女儿。|Zhāng lǎoshī yǒu yí gè nǚ’ér.|Thầy Trương có một cô con gái.
+两|我家有两个孩子。|Wǒ jiā yǒu liǎng gè háizi.|Nhà tôi có hai đứa con.
+儿子|他有两个儿子。|Tā yǒu liǎng gè érzi.|Ông ấy có hai con trai.
+在|我在中国学习汉语。|Wǒ zài Zhōngguó xuéxí Hànyǔ.|Tôi học tiếng Trung ở Trung Quốc.
+工作|我在公司工作。|Wǒ zài gōngsī gōngzuò.|Tôi làm việc ở công ty.
+做|你做什么工作？|Nǐ zuò shénme gōngzuò?|Bạn làm nghề gì?
+医院|她在医院工作。|Tā zài yīyuàn gōngzuò.|Cô ấy làm việc ở bệnh viện.
+医生|她是医生。|Tā shì yīshēng.|Cô ấy là bác sĩ.
+哪儿|你在哪儿学习汉语？|Nǐ zài nǎr xuéxí Hànyǔ?|Bạn học tiếng Trung ở đâu?
+公司|我们公司有二十个人。|Wǒmen gōngsī yǒu èrshí gè rén.|Công ty chúng tôi có hai mươi người.
+谁|她是谁？|Tā shì shéi?|Cô ấy là ai?
+家人|他们都是我的家人。|Tāmen dōu shì wǒ de jiārén.|Họ đều là người nhà của tôi.
+家|这是我家。|Zhè shì wǒ jiā.|Đây là nhà tôi.
+这|这是我的朋友。|Zhè shì wǒ de péngyou.|Đây là bạn của tôi.
+父母|这是你的父母吗？|Zhè shì nǐ de fùmǔ ma?|Đây là ba mẹ của bạn phải không?
+爷爷|那是我的爷爷。|Nà shì wǒ de yéye.|Đó là ông nội tôi.
+多大|你今年多大？|Nǐ jīnnián duō dà?|Năm nay bạn bao nhiêu tuổi?
+年纪|你爷爷多大年纪了？|Nǐ yéye duō dà niánjì le?|Ông nội bạn bao nhiêu tuổi rồi?
+了|他今年七岁了。|Tā jīnnián qī suì le.|Năm nay em ấy bảy tuổi rồi.
+身体|你爷爷身体很好。|Nǐ yéye shēntǐ hěn hǎo.|Ông nội bạn sức khỏe rất tốt.
+那|那是我的姐姐。|Nà shì wǒ de jiějie.|Đó là chị gái tôi.
+姐姐|我姐姐在医院工作。|Wǒ jiějie zài yīyuàn gōngzuò.|Chị gái tôi làm việc ở bệnh viện.
+妹妹|她的妹妹很可爱。|Tā de mèimei hěn kě’ài.|Em gái cô ấy rất dễ thương.
+可爱|孩子很可爱。|Háizi hěn kě’ài.|Đứa bé rất dễ thương.
+今年|我今年二十岁。|Wǒ jīnnián èrshí suì.|Năm nay tôi hai mươi tuổi.
+年|三年|Sān nián|Ba năm
+几|你家有几口人？|Nǐ jiā yǒu jǐ kǒu rén?|Nhà bạn có mấy người?
+岁|她今年六岁。|Tā jīnnián liù suì.|Năm nay cô bé sáu tuổi.
+口|我家有五口人。|Wǒ jiā yǒu wǔ kǒu rén.|Nhà tôi có năm người.
+孩子|我有两个孩子。|Wǒ yǒu liǎng gè háizi.|Tôi có hai đứa con.
+还|我还有一个哥哥。|Wǒ hái yǒu yí gè gēge.|Tôi còn có một anh trai.
+哥哥|我哥哥今年三十五岁。|Wǒ gēge jīnnián sānshíwǔ suì.|Anh trai tôi năm nay ba mươi lăm tuổi.`.split('\n').forEach(l=>{const[k,...r]=l.split('|');EX[k]=r});
+
+return{zh:'我和我的家人',py:'Wǒ hé wǒ de jiārén',tt:'我和我的家人',ttl:`<ruby>第<rt>Dì</rt></ruby><ruby>2<rt>&nbsp;</rt></ruby><ruby>课<rt>kè</rt></ruby> <ruby>我<rt>Wǒ</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>人<rt>rén</rt></ruby>`,vi:'Bài 2: Tôi và gia đình của tôi',goals:`
+<li>Nói và hỏi số lượng: số đếm 0–99, cấu trúc 数 + 量 + N (两个、三十五岁).</li>
+<li>Nói và hỏi tuổi: 我今年二十岁。你今年多大？您多大年纪了？你几岁？</li>
+<li>Giới thiệu và hỏi về gia đình: 我家有四口人。你家有几口人？N₁ + 有 + 数量 + N₂.</li>
+<li>Nói và hỏi nghề nghiệp, nơi làm việc: 你做什么工作？你在哪儿工作？我在公司工作。</li>
+<li>Nói và hỏi chuyên ngành: 你学什么专业？你的专业是什么？</li>
+<li>Hỏi thân phận người khác: 他是谁？这是……，那是……</li>`,V,F,G,GA,GB,GC,RD,RP,LI,S,EX}})();
+DATA['0.0'].py='Tā jiào shénme míngzi';DATA['0.1'].py='Wǒ hé wǒ de jiārén';
+nav();
+</script></body></html>
